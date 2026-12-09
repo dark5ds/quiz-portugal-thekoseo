@@ -1,233 +1,341 @@
 [
   {
-    "pergunta": "Qual o filme sul-coreano realizado por Bong Joon-ho que se tornou a primeira obra de língua não inglesa a vencer o Óscar de Melhor Filme (2020)?",
-    "opcoes": ["Parasitas", "Oldboy", "Mademoiselle", "A Lição"],
-    "resposta_correta": "Parasitas"
+    "pergunta": "Qual o realizador português que filmou 'A Lei da Terra' (1977) com o coletivo Grupo Zero sobre a Reforma Agrária no Alentejo?",
+    "opcoes": ["Solveig Nordlund e Alberto Seixas Santos", "Manoel de Oliveira", "João César Monteiro", "Pedro Costa"],
+    "resposta_correta": "Solveig Nordlund e Alberto Seixas Santos"
   },
   {
-    "pergunta": "Quem realizou o filme de culto 'Pulp Fiction' (1994)?",
-    "opcoes": ["Quentin Tarantino", "Martin Scorsese", "Wes Anderson", "Robert Rodriguez"],
-    "resposta_correta": "Quentin Tarantino"
+    "pergunta": "Qual o título do filme mudo português de 1923 realizado pelo francês Georges Pallu, adaptado do romance de Júlio Dinis?",
+    "opcoes": ["Os Fidalgos da Casa Mourisca", "A Canção de Lisboa", "O Pátio das Cantigas", "Aniki"],
+    "resposta_correta": "Os Fidalgos da Casa Mourisca"
   },
   {
-    "pergunta": "Qual o nome do realizador português que dirigiu os filmes 'Recordações da Casa Amarela' e 'A Comédia de Deus'?",
-    "opcoes": ["João César Monteiro", "Manoel de Oliveira", "Pedro Costa", "Miguel Gomes"],
+    "pergunta": "Qual o nome da produtora fundada no Porto em 1918 por Henrique Alegria e Rino Lupo que marcou o cinema mudo português?",
+    "opcoes": ["Invicta Film", "Porto Filmes", "Cinema do Porto", "União Film"],
+    "resposta_correta": "Invicta Film"
+  },
+  {
+    "pergunta": "Qual o filme de 1933 realizado por Rino Lupo sobre a vida dos pescadores de Ílhavo e da ria de Aveiro?",
+    "opcoes": ["Lobos", "Fátima Milagrosa", "A Ria", "Pescadores de Aveiro"],
+    "resposta_correta": "Lobos"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro estúdio cinematográfico português construído especificamente para cinema sonoro em Lisboa, inaugurado em 1932?",
+    "opcoes": ["Tobis Portuguesa", "União Film", "Estúdio Nacional", "Cinema Português"],
+    "resposta_correta": "Tobis Portuguesa"
+  },
+  {
+    "pergunta": "Qual o realizador português que dirigiu 'Acto da Primavera' (1963), filme híbrido entre documentário e ficção rodado em Curalha?",
+    "opcoes": ["Manoel de Oliveira", "João César Monteiro", "Manoel de Oliveira (Manoel de Oliveira)", "Pedro Costa"],
+    "resposta_correta": "Manoel de Oliveira"
+  },
+  {
+    "pergunta": "Qual o filme português de 1971 realizado por António da Cunha Telles que marcou a transição estética do Cinema Novo?",
+    "opcoes": ["O Cerco", "A Árvore", "O Fim", "O Caminho"],
+    "resposta_correta": "O Cerco"
+  },
+  {
+    "pergunta": "Qual o nome do realizador português que dirigiu 'Brandos Costumes' (1975), ensaio cinematográfico sobre o salazarismo e a família?",
+    "opcoes": ["Alberto Seixas Santos", "Manoel de Oliveira", "João César Monteiro", "Pedro Costa"],
+    "resposta_correta": "Alberto Seixas Santos"
+  },
+  {
+    "pergunta": "Qual o filme de 1981 realizado por Jorge Silva Melo que retrata um grupo de jovens intelectuais em Lisboa após o 25 de Abril?",
+    "opcoes": ["Passagem ou a Meio Caminho", "O Caminho", "A Transição", "Lisboa 75"],
+    "resposta_correta": "Passagem ou a Meio Caminho"
+  },
+  {
+    "pergunta": "Qual o realizador português que dirigiu 'Nuvem' (1991) e 'Corte de Cabelo' (1995)?",
+    "opcoes": ["Joaquim Sapinho", "Manoel de Oliveira", "Pedro Costa", "João César Monteiro"],
+    "resposta_correta": "Joaquim Sapinho"
+  },
+  {
+    "pergunta": "Qual o filme de 1964 realizado pelo cineasta soviético Sergei Parajanov que revolucionou o cinema poético ucraniano e arménio?",
+    "opcoes": ["Sombras dos Antepassados Esquecidos", "O Espelho", "O Sonho", "A Memória"],
+    "resposta_correta": "Sombras dos Antepassados Esquecidos"
+  },
+  {
+    "pergunta": "Qual o realizador húngaro conhecido pelos seus planos-sequência extremamente longos e a preto e branco em filmes como 'Sátántangó' (1994)?",
+    "opcoes": ["Béla Tarr", "Andrei Tarkovsky", "László Nemes", "István Szabó"],
+    "resposta_correta": "Béla Tarr"
+  },
+  {
+    "pergunta": "Qual o realizador filipino famoso por filmes de longa duração sobre a história e trauma das Filipinas, como 'Norte, o Fim da História' (2013)?",
+    "opcoes": ["Lav Diaz", "Brillante Mendoza", "Erik Matti", "Kidlat Tahimik"],
+    "resposta_correta": "Lav Diaz"
+  },
+  {
+    "pergunta": "Qual o cineasta experimental norte-americano que criou 'Meshes of the Afternoon' (1943)?",
+    "opcoes": ["Maya Deren", "Stan Brakhage", "Kenneth Anger", "Andy Warhol"],
+    "resposta_correta": "Maya Deren"
+  },
+  {
+    "pergunta": "Qual o realizador francês que dirigiu 'O Processo de Joana d'Arc' (1962) e 'Um Condenado à Morte Escapou' (1956)?",
+    "opcoes": ["Robert Bresson", "Jean Luc Godard", "François Truffaut", "Jean Renoir"],
+    "resposta_correta": "Robert Bresson"
+  },
+  {
+    "pergunta": "Qual o realizador dinamarquês que dirigiu 'A Paixão de Joana d'Arc' (1928) e 'Ordet - A Palavra' (1955)?",
+    "opcoes": ["Carl Theodor Dreyer", "Lars von Trier", "Thomas Vinterberg", "Carl Theodor Dreyer (Carl Dreyer)"],
+    "resposta_correta": "Carl Theodor Dreyer"
+  },
+  {
+    "pergunta": "Qual o realizador taiwanês que dirigiu 'Yi Yi' (2000) e 'A Brighter Summer Day' (1991)?",
+    "opcoes": ["Edward Yang", "Ang Lee", "Hou Hsiao-hsien", "Tsai Ming-liang"],
+    "resposta_correta": "Edward Yang"
+  },
+  {
+    "pergunta": "Qual o realizador chinês da Quinta Geração que dirigiu 'Lanternas Vermelhas' (1991) e 'Viver!' (1994)?",
+    "opcoes": ["Zhang Yimou", "Wong Kar-wai", "Ang Lee", "Chen Kaige"],
+    "resposta_correta": "Zhang Yimou"
+  },
+  {
+    "pergunta": "Qual o realizador taiwanês que dirigiu 'Vive L'Amour' (1994) e 'Adeus, Dragon Inn' (2003)?",
+    "opcoes": ["Tsai Ming-liang", "Ang Lee", "Edward Yang", "Hou Hsiao-hsien"],
+    "resposta_correta": "Tsai Ming-liang"
+  },
+  {
+    "pergunta": "Qual o cineasta soviético pioneiro do cinema-verdade (Kino-Pravda) que realizou 'O Homem da Câmara de Filmar' (1929)?",
+    "opcoes": ["Dziga Vertov", "Sergei Eisenstein", "Andrei Tarkovsky", "Sergei Parajanov"],
+    "resposta_correta": "Dziga Vertov"
+  },
+  {
+    "pergunta": "Qual o realizador francês que dirigiu 'Hiroshima Meu Amor' (1959) com argumento de Marguerite Duras?",
+    "opcoes": ["Alain Resnais", "Jean-Luc Godard", "François Truffaut", "Chris Marker"],
+    "resposta_correta": "Alain Resnais"
+  },
+  {
+    "pergunta": "Qual o realizador italiano que dirigiu 'O Eclipse' (1962) e 'A Aventura' (1960)?",
+    "opcoes": ["Michelangelo Antonioni", "Federico Fellini", "Luchino Visconti", "Pier Paolo Pasolini"],
+    "resposta_correta": "Michelangelo Antonioni"
+  },
+    {
+    "pergunta": "Qual o realizador italiano que dirigiu 'O Evangelho Segundo São Mateus' (1964) e 'Teorema' (1968)?",
+    "opcoes": ["Pier Paolo Pasolini", "Federico Fellini", "Michelangelo Antonioni", "Luchino Visconti"],
+    "resposta_correta": "Pier Paolo Pasolini"
+  },
+  {
+    "pergunta": "Qual o realizador alemão do Novo Cinema Alemão que dirigiu 'O Casamento de Maria Braun' (1979) e 'Ali: O Medo Come a Alma' (1974)?",
+    "opcoes": ["Rainer Werner Fassbinder", "Werner Herzog", "Wim Wenders", "Fritz Lang"],
+    "resposta_correta": "Rainer Werner Fassbinder"
+  },
+  {
+    "pergunta": "Qual o filme português de 1989 realizado por Pedro Costa a preto e branco sobre uma enfermeira que viaja para Cabo Verde?",
+    "opcoes": ["O Sangue", "Juventude em Marcha", "Cavalo Dinheiro", "O Fim do Mundo"],
+    "resposta_correta": "O Sangue"
+  },
+  {
+    "pergunta": "Qual o nome do realizador português que dirigiu 'A Flor do Mar' (1986) e 'O Último Mergulho' (1992)?",
+    "opcoes": ["João César Monteiro", "Manoel de Oliveira", "Pedro Costa", "João Mário Grilo"],
     "resposta_correta": "João César Monteiro"
   },
   {
-    "pergunta": "Qual o filme português de 2012 realizado por Miguel Gomes que venceu o Prémio Alfred Bauer no Festival de Berlim?",
-    "opcoes": ["Tabu", "A Gaiola Dourada", "A Herdade", "Os Embaixadores"],
-    "resposta_correta": "Tabu"
+    "pergunta": "Qual o realizador português que dirigiu 'Xavier' (1992)?",
+    "opcoes": ["Manuel Mozos", "João Mário Grilo", "Pedro Costa", "Manoel de Oliveira"],
+    "resposta_correta": "Manuel Mozos"
   },
   {
-    "pergunta": "Em que filme de 1994 Tom Hanks interpreta um homem com quociente de inteligência abaixo da média?",
-    "opcoes": ["Forrest Gump", "Austin Powers", "Cast Away", "Saving Private Ryan"],
-    "resposta_correta": "Forrest Gump"
+    "pergunta": "Qual o filme português de 2014 realizado por Pedro Costa que sucede a 'Juventude em Marcha'?",
+    "opcoes": ["Cavalo Dinheiro", "O Sangue", "No Quarto da Vanda", "Os Mutantes"],
+    "resposta_correta": "Cavalo Dinheiro"
   },
   {
-    "pergunta": "Quem realizou a trilogia 'O Cavaleiro das Trevas' (Batman) protagonizada por Christian Bale?",
-    "opcoes": ["Christopher Nolan", "Tim Burton", "Zack Snyder", "Ridley Scott"],
-    "resposta_correta": "Christopher Nolan"
+    "pergunta": "Qual o realizador tailandês que venceu a Palma de Ouro em Cannes em 2010 com 'O Tio Boonmee que se Lembra das Suas Vidas Anteriores'?",
+    "opcoes": ["Apichatpong Weerasethakul", "Wong Kar-wai", "Ang Lee", "Tsai Ming-liang"],
+    "resposta_correta": "Apichatpong Weerasethakul"
   },
   {
-    "pergunta": "Qual o nome do filme de 1999 realizado por David Fincher sobre um clube clandestino de lutas?",
-    "opcoes": ["Clube de Combate (Fight Club)", "Se7en", "Fight Club", "Fight Society"],
-    "resposta_correta": "Clube de Combate (Fight Club)"
+    "pergunta": "Qual o realizador georgiano-francês que dirigiu 'A Queda das Folhas' (1966) e 'Adeus, Terra Firme' (1999)?",
+    "opcoes": ["Otar Iosseliani", "Sergei Parajanov", "Andrei Tarkovsky", "Otar Iosseliani (Otar)"],
+    "resposta_correta": "Otar Iosseliani"
   },
   {
-    "pergunta": "Que ator interpretou a personagem Vito Corleone no primeiro filme da trilogia 'O Padrinho' (1972)?",
-    "opcoes": ["Marlon Brando", "Al Pacino", "Robert De Niro", "Jack Nicholson"],
-    "resposta_correta": "Marlon Brando"
+    "pergunta": "Qual o filme de 1975 realizado por Chantal Akerman considerado um marco do cinema feminista e minimalista?",
+    "opcoes": ["Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles", "A Noite de 1365", "La Règle du Jeu", "L'Atalante"],
+    "resposta_correta": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles"
   },
   {
-    "pergunta": "Qual o nome do computador com inteligência artificial que se revolta contra os astronautas no filme '2001: Odisseia no Espaço'?",
-    "opcoes": ["HAL 9000", "Skynet", "JARVIS", "V.I.N.CENT"],
-    "resposta_correta": "HAL 9000"
+    "pergunta": "Qual o realizador senegalês considerado o 'Pai do Cinema Africano', autor de 'A Negra de...' (1966)?",
+    "opcoes": ["Ousmane Sembène", "Djibril Diop Mambéty", "Souleymane Cissé", "Abderrahmane Sissako"],
+    "resposta_correta": "Ousmane Sembène"
   },
   {
-    "pergunta": "Quem realizou o filme '2001: Odisseia no Espaço' (1968)?",
-    "opcoes": ["Stanley Kubrick", "Steven Spielberg", "George Lucas", "Ridley Scott"],
-    "resposta_correta": "Stanley Kubrick"
+    "pergunta": "Qual o realizador maliano que venceu o Prémio do Júri em Cannes em 1987 com 'Yeelen - A Luz'?",
+    "opcoes": ["Souleymane Cissé", "Djibril Diop", "Ousmane Sembène", "Abderrahmane Sissako"],
+    "resposta_correta": "Souleymane Cissé"
   },
   {
-    "pergunta": "Qual o filme português de 1942 que apresenta o trabalho de Vasco Santana e António Silva?",
-    "opcoes": ["O Pátio das Cantigas", "A Canção de Lisboa", "Aniki", "A Severa"],
-    "resposta_correta": "O Pátio das Cantigas"
+    "pergunta": "Qual o realizador argentino que dirigiu 'A Ciénaga' (2001) e 'Zama' (2017)?",
+    "opcoes": ["Lucrecia Martel", "Alfonso Cuarón", "Guillermo del Toro", "Pablo Larraín"],
+    "resposta_correta": "Lucrecia Martel"
   },
   {
-    "pergunta": "Em que ano foi lançado o primeiro filme sonoro do cinema português, 'A Severa'?",
-    "opcoes": ["1931", "1927", "1935", "1940"],
-    "resposta_correta": "1931"
+    "pergunta": "Qual o realizador chileno que dirigiu o documentário épico 'A Batalha do Chile' (1975–1979)?",
+    "opcoes": ["Patricio Guzmán", "Pablo Larraín", "Andrés Oppenheimer", "Patricio Guzmán (Guzmán)"],
+    "resposta_correta": "Patricio Guzmán"
   },
   {
-    "pergunta": "Qual o nome do ator português que protagonizou 'O Pai Tirano' (1941)?",
-    "opcoes": ["Ribeirinho (Francisco Ribeiro)", "Vasco Santana", "António Silva", "Comédia de Portugal"],
-    "resposta_correta": "Ribeirinho (Francisco Ribeiro)"
+    "pergunta": "Qual o realizador russo que dirigiu 'A Arca Russa' (2002), filmado num único plano-sequência?",
+    "opcoes": ["Alexander Sokurov", "Andrei Tarkovsky", "Sergei Parajanov", "Sergei Eisenstein"],
+    "resposta_correta": "Alexander Sokurov"
   },
   {
-    "pergunta": "Que compositor alemão criou as bandas sonoras de 'A Origem' (Inception) e 'Interstellar'?",
-    "opcoes": ["Hans Zimmer", "John Williams", "Ennio Morricone", "Danny Elfman"],
-    "resposta_correta": "Hans Zimmer"
+    "pergunta": "Qual o realizador japonês que dirigiu 'Contos da Lua Vaga' (Ugetsu, 1953) e 'O Intendente Sansho' (1954)?",
+    "opcoes": ["Kenji Mizoguchi", "Akira Kurosawa", "Yasujirō Ozu", "Hayao Miyazaki"],
+    "resposta_correta": "Kenji Mizoguchi"
   },
   {
-    "pergunta": "Qual o filme de 2000 realizado por Ridley Scott em que Russell Crowe interpreta um general romano?",
-    "opcoes": ["Gladiador", "Troia", "Cruzada", "Napoleão"],
-    "resposta_correta": "Gladiador"
+    "pergunta": "Qual o realizador japonês que dirigiu 'Harakiri' (1962) e a trilogia 'A Condição Humana'?",
+    "opcoes": ["Masaki Kobayashi", "Akira Kurosawa", "Kenji Mizoguchi", "Nagisa Oshima"],
+    "resposta_correta": "Masaki Kobayashi"
   },
   {
-    "pergunta": "Que atriz venceu o Óscar de Melhor Atriz pelo seu papel no filme musical 'La La Land' (2016)?",
-    "opcoes": ["Emma Stone", "Emma Watson", "Jennifer Lawrence", "Scarlett Johansson"],
-    "resposta_correta": "Emma Stone"
+    "pergunta": "Qual o realizador indiano da escola de Bengala que dirigiu a 'Trilogia de Apu'?",
+    "opcoes": ["Satyajit Ray", "Ritwik Ghatak", "Mrinal Sen", "Satyajit Ray (Ray)"],
+    "resposta_correta": "Satyajit Ray"
   },
   {
-    "pergunta": "Qual o filme de 1991 onde Anthony Hopkins interpreta o psiquiatra canibal Hannibal Lecter?",
-    "opcoes": ["O Silêncio dos Inocentes", "Hannibal", "Red Dragon", "The Silence"],
-    "resposta_correta": "O Silêncio dos Inocentes"
+    "pergunta": "Qual o realizador francês que dirigiu 'Playtime - Vida Moderna' (1967) e 'As Férias do Sr. Hulot' (1953)?",
+    "opcoes": ["Jacques Tati", "Jean Renoir", "Jean Luc Godard", "François Truffaut"],
+    "resposta_correta": "Jacques Tati"
   },
   {
-    "pergunta": "Quem realizou o filme de guerra 'A Lista de Schindler' (1993)?",
-    "opcoes": ["Steven Spielberg", "Martin Scorsese", "James Cameron", "Ridley Scott"],
-    "resposta_correta": "Steven Spielberg"
+    "pergunta": "Qual o realizador francês que dirigiu 'A Regra do Jogo' (1939) e 'A Grande Ilusão' (1937)?",
+    "opcoes": ["Jean Renoir", "Jean Luc Godard", "François Truffaut", "Jacques Tati"],
+    "resposta_correta": "Jean Renoir"
   },
   {
-    "pergunta": "Qual o nome da nave espacial comandada por Ellen Ripley no filme 'Alien - O Oitavo Passageiro' (1979)?",
-    "opcoes": ["Nostromo", "Enterprise", "Discovery", "Millennium Falcon"],
-    "resposta_correta": "Nostromo"
+    "pergunta": "Qual o filme de 1945 realizado por Marcel Carné durante a ocupação alemã de França?",
+    "opcoes": ["Os Filhos do Paraíso (Les Enfants du Paradis)", "La Règle du Jeu", "L'Avenir", "La Belle et la Bête"],
+    "resposta_correta": "Os Filhos do Paraíso (Les Enfants du Paradis)"
   },
   {
-    "pergunta": "Qual o filme português de 2019 realizado por Tiago Guedes sobre uma família no Alentejo?",
-    "opcoes": ["A Herdade", "O Som do Mar", "A Gaiola Dourada", "O Pátio"],
-    "resposta_correta": "A Herdade"
+    "pergunta": "Qual o realizador checo que dirigiu 'Comboios Rigorosamente Vigiados' (1966), vencedor do Óscar?",
+    "opcoes": ["Jiří Menzel", "Miloš Forman", "Jan Švankmajer", "Věra Chytilová"],
+    "resposta_correta": "Jiří Menzel"
   },
   {
-    "pergunta": "Que ator interpretou o personagem Joker no filme 'O Cavaleiro das Trevas' (2008)?",
-    "opcoes": ["Heath Ledger", "Joaquin Phoenix", "Jack Nicholson", "Jared Leto"],
-    "resposta_correta": "Heath Ledger"
+    "pergunta": "Qual o filme de 1966 realizado por Věra Chytilová que se tornou o emblema da Nova Vaga Checoslovaca?",
+    "opcoes": ["As Margaridas (Sedmikrásky)", "O Labirinto do Fauno", "O Casamento", "As Flores"],
+    "resposta_correta": "As Margaridas (Sedmikrásky)"
   },
   {
-    "pergunta": "Qual o nome do festival internacional de cinema realizado anualmente em Itália onde se entrega o Leão de Ouro?",
-    "opcoes": ["Festival de Veneza", "Festival de Cannes", "Berlinale", "Sundance"],
-    "resposta_correta": "Festival de Veneza"
-  },
-  {
-    "pergunta": "Qual o filme de animação japonês realizado por Hayao Miyazaki que venceu o Óscar em 2003?",
-    "opcoes": ["A Viagem de Chihiro", "Meu Vizinho Totoro", "Princesa Mononoke", "O Castelo Animado"],
-    "resposta_correta": "A Viagem de Chihiro"
+    "pergunta": "Qual o realizador português que dirigiu 'No Quarto da Vanda' (2000)?",
+    "opcoes": ["Pedro Costa", "Manoel de Oliveira", "João César Monteiro", "Miguel Gomes"],
+    "resposta_correta": "Pedro Costa"
   },
     {
-    "pergunta": "Que realizador espanhol dirigiu filmes como 'Tudo Sobre a Minha Mãe' e 'Fala com Ela'?",
-    "opcoes": ["Pedro Almodóvar", "Guillermo del Toro", "Pedro Almodóvar, mas também Wes Anderson", "Álex de la Iglesia"],
-    "resposta_correta": "Pedro Almodóvar"
+    "pergunta": "Qual o realizador português que dirigiu 'Tabu' (2012) e 'Aquele Querido Mês de Agosto' (2008)?",
+    "opcoes": ["Miguel Gomes", "Manoel de Oliveira", "Pedro Costa", "João César Monteiro"],
+    "resposta_correta": "Miguel Gomes"
   },
   {
-    "pergunta": "Qual o filme de ficção científica de 1982 realizado por Ridley Scott sobre caçadores de androides chamados 'replicantes'?",
-    "opcoes": ["Blade Runner - Perigo Iminente", "Terminator", "Aliens", "Tron"],
-    "resposta_correta": "Blade Runner - Perigo Iminente"
+    "pergunta": "Qual o realizador português que dirigiu 'A Caça' (1964) e 'O Pão' (1959)?",
+    "opcoes": ["Manoel de Oliveira", "Fernando Lopes", "João César Monteiro", "Manoel de Oliveira (Manoel de Oliveira)"],
+    "resposta_correta": "Manoel de Oliveira"
   },
   {
-    "pergunta": "Qual o nome do filme português de 1998 realizado por Leonel Vieira que retrata a juventude nos bairros sociais de Lisboa?",
-    "opcoes": ["Zona J", "O Pátio das Cantigas", "A Gaiola Dourada", "A Vida Invisível"],
-    "resposta_correta": "Zona J"
+    "pergunta": "Qual o realizador português que dirigiu 'Uma Abelha na Chuva' (1972), adaptado do romance de Carlos de Oliveira?",
+    "opcoes": ["Fernando Lopes", "Manoel de Oliveira", "Pedro Costa", "João César Monteiro"],
+    "resposta_correta": "Fernando Lopes"
   },
   {
-    "pergunta": "Quem realizou o filme 'Taxi Driver' (1976), protagonizado por Robert De Niro?",
-    "opcoes": ["Martin Scorsese", "Quentin Tarantino", "Francis Ford Coppola", "Spike Lee"],
-    "resposta_correta": "Martin Scorsese"
+    "pergunta": "Qual o nome do movimento cinematográfico brasileiro dos anos 1960 liderado por Glauber Rocha?",
+    "opcoes": ["Cinema Novo", "Tropicalismo", "Cinema de Guerrilha", "Cinema de Autor"],
+    "resposta_correta": "Cinema Novo"
   },
   {
-    "pergunta": "Qual o nome da personagem interpretada por Uma Thurman que procura vingança nos filmes 'Kill Bill'?",
-    "opcoes": ["Beatrix Kiddo (A Noiva)", "Mia Wallace", "Trinity", "Évelyne Salt"],
-    "resposta_correta": "Beatrix Kiddo (A Noiva)"
+    "pergunta": "Qual o realizador mexicano que dirigiu 'Os Esquecidos' (1950) durante o seu exílio no México?",
+    "opcoes": ["Luis Buñuel", "Guillermo del Toro", "Alfonso Cuarón", "Alejandro González Iñárritu"],
+    "resposta_correta": "Luis Buñuel"
   },
   {
-    "pergunta": "Qual o filme de 1995 realizado por David Fincher sobre um assassino em série que baseia os seus crimes nos sete pecados mortais?",
-    "opcoes": ["Seven - Sete Pecados Mortais", "Fight Club", "Zodíaco", "O Clube da Luta"],
-    "resposta_correta": "Seven - Sete Pecados Mortais"
+    "pergunta": "Qual o realizador norte-americano que dirigiu 'Uma Mulher Sob Influência' (1974) e 'Sombras' (1959)?",
+    "opcoes": ["John Cassavetes", "Martin Scorsese", "Francis Ford Coppola", "Wes Anderson"],
+    "resposta_correta": "John Cassavetes"
   },
   {
-    "pergunta": "Que ator interpretou o papel de Severus Snape na saga cinematográfica 'Harry Potter'?",
-    "opcoes": ["Alan Rickman", "Daniel Radcliffe", "Rupert Grint", "Tom Felton"],
-    "resposta_correta": "Alan Rickman"
+    "pergunta": "Qual o filme de 1971 realizado por Peter Bogdanovich sobre o declínio de uma pequena cidade no Texas?",
+    "opcoes": ["A Última Sessão (The Last Picture Show)", "Nashville", "Boogie Nights", "American Graffiti"],
+    "resposta_correta": "A Última Sessão (The Last Picture Show)"
   },
   {
-    "pergunta": "Qual o nome do réalisateur francês associado a 'Nouvelle Vague' que dirigiu 'O Acossado' (À bout de souffle)?",
-    "opcoes": ["Jean-Luc Godard", "François Truffaut", "Éric Rohmer", "Jean Renoir"],
-    "resposta_correta": "Jean-Luc Godard"
+    "pergunta": "Qual o realizador norte-americano que dirigiu 'Nashville' (1975) e 'MAS*H' (1970)?",
+    "opcoes": ["Robert Altman", "Martin Scorsese", "Wes Anderson", "Wes Anderson (Robert Altman)"],
+    "resposta_correta": "Robert Altman"
   },
   {
-    "pergunta": "Qual o filme português de 2016 realizado por Ivo M. Ferreira baseado nas cartas de António Lobo Antunes durante a Guerra Colonial?",
-    "opcoes": ["Cartas da Guerra", "A Herdade", "A Gaiola Dourada", "O Som do Mar"],
-    "resposta_correta": "Cartas da Guerra"
+    "pergunta": "Qual o realizador alemão que dirigiu 'As Asas do Desejo' (1987) e 'Paris, Texas' (1984)?",
+    "opcoes": ["Wim Wenders", "Werner Herzog", "Fritz Lang", "Rainer Werner Fassbinder"],
+    "resposta_correta": "Wim Wenders"
   },
   {
-    "pergunta": "Que atriz protagonizou o filme 'Boneca de Luxo' (Breakfast at Tiffany's) em 1961?",
-    "opcoes": ["Audrey Hepburn", "Grace Kelly", "Elizabeth Taylor", "Natalie Wood"],
-    "resposta_correta": "Audrey Hepburn"
+    "pergunta": "Qual o nome do compositor japonês que assinou a banda sonora minimalista de 'Merry Christmas, Mr. Lawrence' (1983)?",
+    "opcoes": ["Ryuichi Sakamoto", "Joe Hisaishi", "Ennio Morricone", "Hans Zimmer"],
+    "resposta_correta": "Ryuichi Sakamoto"
   },
   {
-    "pergunta": "Qual o nome do hotel isolado onde decorre o filme de terror 'The Shining' (1980)?",
-    "opcoes": ["Hotel Overlook", "Hotel California", "Grand Hotel", "The Shining Hotel"],
-    "resposta_correta": "Hotel Overlook"
+    "pergunta": "Qual o realizador britânico que dirigiu 'O Cozinheiro, o Ladrão, a Sua Mulher e o Amante Dela' (1989)?",
+    "opcoes": ["Peter Greenaway", "Ken Loach", "Danny Boyle", "Guy Ritchie"],
+    "resposta_correta": "Peter Greenaway"
   },
   {
-    "pergunta": "Quem realizou o filme de guerra 'O Resgate do Soldado Ryan' (1998)?",
-    "opcoes": ["Steven Spielberg", "James Cameron", "Christopher Nolan", "Ridley Scott"],
-    "resposta_correta": "Steven Spielberg"
+    "pergunta": "Qual o realizador britânico que dirigiu 'Terra e Liberdade' (1995) e 'Eu, Daniel Blake' (2016)?",
+    "opcoes": ["Ken Loach", "Christopher Nolan", "Ridley Scott", "Danny Boyle"],
+    "resposta_correta": "Ken Loach"
   },
   {
-    "pergunta": "Qual o filme de 1994 baseado num conto de Stephen King sobre a amizade entre dois reclusos na prisão de Shawshank?",
-    "opcoes": ["Os Condenados de Shawshank", "A Fuga de Shawshank", "Prisão de Shawshank", "Os Condenados de Alcatraz"],
-    "resposta_correta": "Os Condenados de Shawshank"
+    "pergunta": "Qual o realizador francês que dirigiu 'Cléo das 5 às 7' (1962) e 'Os Respigadores e a Respigadora' (2000)?",
+    "opcoes": ["Agnès Varda", "Jean-Luc Godard", "François Truffaut", "Jean Renoir"],
+    "resposta_correta": "Agnès Varda"
   },
   {
-    "pergunta": "Que ator interpretou o personagem Gandalf nas trilogias 'O Senhor dos Anéis' e 'O Hobbit'?",
-    "opcoes": ["Ian McKellen", "Benedict Cumberbatch", "Patrick Stewart", "Sean Connery"],
-    "resposta_correta": "Ian McKellen"
+    "pergunta": "Qual o cineasta francês autor do ensaio cinematográfico 'Sans Soleil' (1983) e da fotonovela 'La Jetée' (1962)?",
+    "opcoes": ["Chris Marker", "Jean-Luc Godard", "Agnès Varda", "Jean Renoir"],
+    "resposta_correta": "Chris Marker"
   },
   {
-    "pergunta": "Qual o nome do realizador português que dirigiu 'Jaime' (1999) e 'Os Imortais' (2003)?",
-    "opcoes": ["António-Pedro Vasconcelos", "Manoel de Oliveira", "Leonel Vieira", "João César Monteiro"],
-    "resposta_correta": "António-Pedro Vasconcelos"
+    "pergunta": "Qual o realizador português que dirigiu 'São Jorge' (2016), protagonizado por Nuno Lopes?",
+    "opcoes": ["Marco Martins", "Miguel Gomes", "Pedro Costa", "Manoel de Oliveira"],
+    "resposta_correta": "Marco Martins"
   },
   {
-    "pergunta": "Qual o filme de 1979 realizado por Francis Ford Coppola inspirado no livro 'O Coração das Trevas'?",
-    "opcoes": ["Apocalypse Now", "O Padrinho", "Apocalypse 2", "Heart of Darkness"],
-    "resposta_correta": "Apocalypse Now"
+    "pergunta": "Qual o filme português de 2005 realizado por Marco Martins e protagonizado por Nuno Lopes?",
+    "opcoes": ["Alice", "Cavalo Dinheiro", "O Sangue", "O Fim do Mundo"],
+    "resposta_correta": "Alice"
   },
   {
-    "pergunta": "Qual o nome da cidade fictícia onde vive Truman Burbank no filme 'The Truman Show' (1998)?",
-    "opcoes": ["Seahaven", "Gotham", "Metropolis", "Los Angeles"],
-    "resposta_correta": "Seahaven"
+    "pergunta": "Qual o realizador português que dirigiu 'O Fantasma' (2000) e 'Morrer Como um Homem' (2009)?",
+    "opcoes": ["João Pedro Rodrigues", "Miguel Gomes", "Pedro Costa", "Manoel de Oliveira"],
+    "resposta_correta": "João Pedro Rodrigues"
   },
   {
-    "pergunta": "Que ator interpretou o personagem Truman Burbank em 'The Truman Show'?",
-    "opcoes": ["Jim Carrey", "Adam Sandler", "Ben Stiller", "Will Smith"],
-    "resposta_correta": "Jim Carrey"
+    "pergunta": "Qual o filme de 1928 realizado por Victor Sjöström protagonizado por Lillian Gish?",
+    "opcoes": ["O Vento (The Wind)", "Nosso Lar", "O Destino", "Vento de Mudança"],
+    "resposta_correta": "O Vento (The Wind)"
   },
   {
-    "pergunta": "Qual o filme de 1960 realizado por Alfred Hitchcock famoso pela cena do assassinato no duche?",
-    "opcoes": ["Psico (Psycho)", "Vertigo", "The Birds", "Rear Window"],
-    "resposta_correta": "Psico (Psycho)"
+    "pergunta": "Qual o realizador austro-húngaro que dirigiu o épico mudo 'Ouro e Maldição' (Greed, 1924)?",
+    "opcoes": ["Erich von Stroheim", "F.W. Murnau", "Fritz Lang", "Erich von Stroheim (Erich)"],
+    "resposta_correta": "Erich von Stroheim"
   },
   {
-    "pergunta": "Qual o nome do realizador mexicano que venceu o Óscar de Melhor Realizador por 'Gravidade' (2013) e 'Roma' (2018)?",
-    "opcoes": ["Alfonso Cuarón", "Guillermo del Toro", "Alejandro G. Iñárritu", "Alfonso Cuarón, mas também Cuarón"],
-    "resposta_correta": "Alfonso Cuarón"
+    "pergunta": "Qual o nome do crítico e teórico francês fundador da revista 'Cahiers du Cinéma' em 1951?",
+    "opcoes": ["André Bazin", "François Truffaut", "Jean-Luc Godard", "Éric Rohmer"],
+    "resposta_correta": "André Bazin"
   },
   {
-    "pergunta": "Qual o filme português de 2022 realizado por João Pedro Rodrigues que mistura musical e fantasia?",
-    "opcoes": ["Fogo-Fátuo", "A Gaiola Dourada", "A Herdade", "A Vida Invisível"],
-    "resposta_correta": "Fogo-Fátuo"
+    "pergunta": "Qual o realizador britânico que dirigiu 'Os Sapatinhos Vermelhos' (1948) e 'Narciso Negro' (1947)?",
+    "opcoes": ["Michael Powell", "David Lean", "Alfred Hitchcock", "Michael Powell (Michael)"],
+    "resposta_correta": "Michael Powell"
   },
   {
-    "pergunta": "Que ator interpretou o papel de Willy Wonka no filme original de 1971 'A Fantástica Fábrica de Chocolate'?",
-    "opcoes": ["Gene Wilder", "Johnny Depp", "Jack Nicholson", "Will Smith"],
-    "resposta_correta": "Gene Wilder"
-  },
-  {
-    "pergunta": "Qual o filme de 2014 realizado por Damien Chazelle sobre um jovem baterista de jazz?",
-    "opcoes": ["Whiplash - Nos Limites", "La La Land", "City of Stars", "Jazz"],
-    "resposta_correta": "Whiplash - Nos Limites"
+    "pergunta": "Qual o filme português de 1999 realizado por Teresa Villaverde sobre jovens toxicodependentes?",
+    "opcoes": ["Os Mutantes", "A Gaiola Dourada", "A Herdade", "O Sangue"],
+    "resposta_correta": "Os Mutantes"
   }
 ]
+
+
+
 
