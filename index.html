@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Helper - Quiz Portugal - The Koseo - Muita Sorte</title>
+    <style>
+        body { background-color: #2b2d3c; color: #ffffff; font-family: Arial, sans-serif; display: flex; justify-content: center; padding-top: 50px; margin: 0; }
+        .container { width: 100%; max-width: 700px; padding: 20px; }
+        h1 { font-weight: normal; margin-bottom: 20px; }
+        label { display: block; font-weight: bold; margin-bottom: 8px; margin-top: 16px; font-size: 14px; }
+        select { width: 100%; padding: 12px; background-color: #1e202b; color: #ffffff; border: 1px solid #3f4257; border-radius: 4px; font-size: 15px; box-sizing: border-box; }
+        button { width: 100%; padding: 15px; background-color: #1e202b; color: #ffffff; border: none; border-radius: 4px; font-weight: bold; font-size: 15px; margin-top: 25px; cursor: pointer; letter-spacing: 1px; }
+        button:hover { background-color: #14151d; }
+        #resultado-box { display: none; background-color: #1b8a5a; padding: 15px; border-radius: 4px; margin-top: 25px; }
+        #url-gerado { background-color: #1e202b; color: #e0e0e0; padding: 12px; border-radius: 4px; font-family: monospace; word-break: break-all; margin: 0 0 10px 0; }
+        .btn-copiar { background-color: #2b2d3c; padding: 8px 15px; margin-top: 0; width: auto; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>API Helper - Quiz Portugal - The Koseo - Muita Sorte </h1>
+        <h2>Espero que com esta ferramenta possam obter respostas para os teus quizzes e que te nesta nova fase</h2>
+        <label for="category">Selecionar Categoria:</label>
+        <select id="category">
+            <option value="historia">História de Portugal</option>
+            <option value="desporto">Desporto</option>
+            <option value="cinema">Cinema</option>
+        </select>
+
+        <label for="difficulty">Selecionar Nível de Dificuldade:</label>
+        <select id="difficulty">
+            <option value="1">Nível 1 - Fácil</option>
+            <option value="2">Nível 2 - Médio</option>
+            <option value="3">Nível 3 - Difícil</option>
+        </select>
+
+        <button onclick="gerarUrl()">GENERATE API URL</button>
+
+        <div id="resultado-box">
+            <p id="url-gerado"></p>
+            <button class="btn-copiar" onclick="copiarUrl()">Copiar Link</button>
+        </div>
+    </div>
+
+    <script>
+        function gerarUrl() {
+            const categoria = document.getElementById('category').value;
+            const nivel = document.getElementById('difficulty').value;
+            const ficheiro = `${categoria}_${nivel}.json`;
+            
+            const baseUrl = window.location.href.substring(0, window.location.href.lastIndexOf('/') + 1);
+            const urlFinal = baseUrl + ficheiro;
+            
+            document.getElementById('url-gerado').innerText = urlFinal;
+            document.getElementById('resultado-box').style.display = 'block';
+        }
+
+        function copiarUrl() {
+            const texto = document.getElementById('url-gerado').innerText;
+            navigator.clipboard.writeText(texto);
+            alert("Link copiado!");
+        }
+    </script>
+</body>
+</html>
