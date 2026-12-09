@@ -1,0 +1,233 @@
+[
+  {
+    "pergunta": "Qual o filme sul-coreano realizado por Bong Joon-ho que se tornou a primeira obra de língua não inglesa a vencer o Óscar de Melhor Filme (2020)?",
+    "opcoes": ["Parasitas", "Oldboy", "Mademoiselle", "A Lição"],
+    "resposta_correta": "Parasitas"
+  },
+  {
+    "pergunta": "Quem realizou o filme de culto 'Pulp Fiction' (1994)?",
+    "opcoes": ["Quentin Tarantino", "Martin Scorsese", "Wes Anderson", "Robert Rodriguez"],
+    "resposta_correta": "Quentin Tarantino"
+  },
+  {
+    "pergunta": "Qual o nome do realizador português que dirigiu os filmes 'Recordações da Casa Amarela' e 'A Comédia de Deus'?",
+    "opcoes": ["João César Monteiro", "Manoel de Oliveira", "Pedro Costa", "Miguel Gomes"],
+    "resposta_correta": "João César Monteiro"
+  },
+  {
+    "pergunta": "Qual o filme português de 2012 realizado por Miguel Gomes que venceu o Prémio Alfred Bauer no Festival de Berlim?",
+    "opcoes": ["Tabu", "A Gaiola Dourada", "A Herdade", "Os Embaixadores"],
+    "resposta_correta": "Tabu"
+  },
+  {
+    "pergunta": "Em que filme de 1994 Tom Hanks interpreta um homem com quociente de inteligência abaixo da média?",
+    "opcoes": ["Forrest Gump", "Austin Powers", "Cast Away", "Saving Private Ryan"],
+    "resposta_correta": "Forrest Gump"
+  },
+  {
+    "pergunta": "Quem realizou a trilogia 'O Cavaleiro das Trevas' (Batman) protagonizada por Christian Bale?",
+    "opcoes": ["Christopher Nolan", "Tim Burton", "Zack Snyder", "Ridley Scott"],
+    "resposta_correta": "Christopher Nolan"
+  },
+  {
+    "pergunta": "Qual o nome do filme de 1999 realizado por David Fincher sobre um clube clandestino de lutas?",
+    "opcoes": ["Clube de Combate (Fight Club)", "Se7en", "Fight Club", "Fight Society"],
+    "resposta_correta": "Clube de Combate (Fight Club)"
+  },
+  {
+    "pergunta": "Que ator interpretou a personagem Vito Corleone no primeiro filme da trilogia 'O Padrinho' (1972)?",
+    "opcoes": ["Marlon Brando", "Al Pacino", "Robert De Niro", "Jack Nicholson"],
+    "resposta_correta": "Marlon Brando"
+  },
+  {
+    "pergunta": "Qual o nome do computador com inteligência artificial que se revolta contra os astronautas no filme '2001: Odisseia no Espaço'?",
+    "opcoes": ["HAL 9000", "Skynet", "JARVIS", "V.I.N.CENT"],
+    "resposta_correta": "HAL 9000"
+  },
+  {
+    "pergunta": "Quem realizou o filme '2001: Odisseia no Espaço' (1968)?",
+    "opcoes": ["Stanley Kubrick", "Steven Spielberg", "George Lucas", "Ridley Scott"],
+    "resposta_correta": "Stanley Kubrick"
+  },
+  {
+    "pergunta": "Qual o filme português de 1942 que apresenta o trabalho de Vasco Santana e António Silva?",
+    "opcoes": ["O Pátio das Cantigas", "A Canção de Lisboa", "Aniki", "A Severa"],
+    "resposta_correta": "O Pátio das Cantigas"
+  },
+  {
+    "pergunta": "Em que ano foi lançado o primeiro filme sonoro do cinema português, 'A Severa'?",
+    "opcoes": ["1931", "1927", "1935", "1940"],
+    "resposta_correta": "1931"
+  },
+  {
+    "pergunta": "Qual o nome do ator português que protagonizou 'O Pai Tirano' (1941)?",
+    "opcoes": ["Ribeirinho (Francisco Ribeiro)", "Vasco Santana", "António Silva", "Comédia de Portugal"],
+    "resposta_correta": "Ribeirinho (Francisco Ribeiro)"
+  },
+  {
+    "pergunta": "Que compositor alemão criou as bandas sonoras de 'A Origem' (Inception) e 'Interstellar'?",
+    "opcoes": ["Hans Zimmer", "John Williams", "Ennio Morricone", "Danny Elfman"],
+    "resposta_correta": "Hans Zimmer"
+  },
+  {
+    "pergunta": "Qual o filme de 2000 realizado por Ridley Scott em que Russell Crowe interpreta um general romano?",
+    "opcoes": ["Gladiador", "Troia", "Cruzada", "Napoleão"],
+    "resposta_correta": "Gladiador"
+  },
+  {
+    "pergunta": "Que atriz venceu o Óscar de Melhor Atriz pelo seu papel no filme musical 'La La Land' (2016)?",
+    "opcoes": ["Emma Stone", "Emma Watson", "Jennifer Lawrence", "Scarlett Johansson"],
+    "resposta_correta": "Emma Stone"
+  },
+  {
+    "pergunta": "Qual o filme de 1991 onde Anthony Hopkins interpreta o psiquiatra canibal Hannibal Lecter?",
+    "opcoes": ["O Silêncio dos Inocentes", "Hannibal", "Red Dragon", "The Silence"],
+    "resposta_correta": "O Silêncio dos Inocentes"
+  },
+  {
+    "pergunta": "Quem realizou o filme de guerra 'A Lista de Schindler' (1993)?",
+    "opcoes": ["Steven Spielberg", "Martin Scorsese", "James Cameron", "Ridley Scott"],
+    "resposta_correta": "Steven Spielberg"
+  },
+  {
+    "pergunta": "Qual o nome da nave espacial comandada por Ellen Ripley no filme 'Alien - O Oitavo Passageiro' (1979)?",
+    "opcoes": ["Nostromo", "Enterprise", "Discovery", "Millennium Falcon"],
+    "resposta_correta": "Nostromo"
+  },
+  {
+    "pergunta": "Qual o filme português de 2019 realizado por Tiago Guedes sobre uma família no Alentejo?",
+    "opcoes": ["A Herdade", "O Som do Mar", "A Gaiola Dourada", "O Pátio"],
+    "resposta_correta": "A Herdade"
+  },
+  {
+    "pergunta": "Que ator interpretou o personagem Joker no filme 'O Cavaleiro das Trevas' (2008)?",
+    "opcoes": ["Heath Ledger", "Joaquin Phoenix", "Jack Nicholson", "Jared Leto"],
+    "resposta_correta": "Heath Ledger"
+  },
+  {
+    "pergunta": "Qual o nome do festival internacional de cinema realizado anualmente em Itália onde se entrega o Leão de Ouro?",
+    "opcoes": ["Festival de Veneza", "Festival de Cannes", "Berlinale", "Sundance"],
+    "resposta_correta": "Festival de Veneza"
+  },
+  {
+    "pergunta": "Qual o filme de animação japonês realizado por Hayao Miyazaki que venceu o Óscar em 2003?",
+    "opcoes": ["A Viagem de Chihiro", "Meu Vizinho Totoro", "Princesa Mononoke", "O Castelo Animado"],
+    "resposta_correta": "A Viagem de Chihiro"
+  },
+    {
+    "pergunta": "Que realizador espanhol dirigiu filmes como 'Tudo Sobre a Minha Mãe' e 'Fala com Ela'?",
+    "opcoes": ["Pedro Almodóvar", "Guillermo del Toro", "Pedro Almodóvar, mas também Wes Anderson", "Álex de la Iglesia"],
+    "resposta_correta": "Pedro Almodóvar"
+  },
+  {
+    "pergunta": "Qual o filme de ficção científica de 1982 realizado por Ridley Scott sobre caçadores de androides chamados 'replicantes'?",
+    "opcoes": ["Blade Runner - Perigo Iminente", "Terminator", "Aliens", "Tron"],
+    "resposta_correta": "Blade Runner - Perigo Iminente"
+  },
+  {
+    "pergunta": "Qual o nome do filme português de 1998 realizado por Leonel Vieira que retrata a juventude nos bairros sociais de Lisboa?",
+    "opcoes": ["Zona J", "O Pátio das Cantigas", "A Gaiola Dourada", "A Vida Invisível"],
+    "resposta_correta": "Zona J"
+  },
+  {
+    "pergunta": "Quem realizou o filme 'Taxi Driver' (1976), protagonizado por Robert De Niro?",
+    "opcoes": ["Martin Scorsese", "Quentin Tarantino", "Francis Ford Coppola", "Spike Lee"],
+    "resposta_correta": "Martin Scorsese"
+  },
+  {
+    "pergunta": "Qual o nome da personagem interpretada por Uma Thurman que procura vingança nos filmes 'Kill Bill'?",
+    "opcoes": ["Beatrix Kiddo (A Noiva)", "Mia Wallace", "Trinity", "Évelyne Salt"],
+    "resposta_correta": "Beatrix Kiddo (A Noiva)"
+  },
+  {
+    "pergunta": "Qual o filme de 1995 realizado por David Fincher sobre um assassino em série que baseia os seus crimes nos sete pecados mortais?",
+    "opcoes": ["Seven - Sete Pecados Mortais", "Fight Club", "Zodíaco", "O Clube da Luta"],
+    "resposta_correta": "Seven - Sete Pecados Mortais"
+  },
+  {
+    "pergunta": "Que ator interpretou o papel de Severus Snape na saga cinematográfica 'Harry Potter'?",
+    "opcoes": ["Alan Rickman", "Daniel Radcliffe", "Rupert Grint", "Tom Felton"],
+    "resposta_correta": "Alan Rickman"
+  },
+  {
+    "pergunta": "Qual o nome do réalisateur francês associado a 'Nouvelle Vague' que dirigiu 'O Acossado' (À bout de souffle)?",
+    "opcoes": ["Jean-Luc Godard", "François Truffaut", "Éric Rohmer", "Jean Renoir"],
+    "resposta_correta": "Jean-Luc Godard"
+  },
+  {
+    "pergunta": "Qual o filme português de 2016 realizado por Ivo M. Ferreira baseado nas cartas de António Lobo Antunes durante a Guerra Colonial?",
+    "opcoes": ["Cartas da Guerra", "A Herdade", "A Gaiola Dourada", "O Som do Mar"],
+    "resposta_correta": "Cartas da Guerra"
+  },
+  {
+    "pergunta": "Que atriz protagonizou o filme 'Boneca de Luxo' (Breakfast at Tiffany's) em 1961?",
+    "opcoes": ["Audrey Hepburn", "Grace Kelly", "Elizabeth Taylor", "Natalie Wood"],
+    "resposta_correta": "Audrey Hepburn"
+  },
+  {
+    "pergunta": "Qual o nome do hotel isolado onde decorre o filme de terror 'The Shining' (1980)?",
+    "opcoes": ["Hotel Overlook", "Hotel California", "Grand Hotel", "The Shining Hotel"],
+    "resposta_correta": "Hotel Overlook"
+  },
+  {
+    "pergunta": "Quem realizou o filme de guerra 'O Resgate do Soldado Ryan' (1998)?",
+    "opcoes": ["Steven Spielberg", "James Cameron", "Christopher Nolan", "Ridley Scott"],
+    "resposta_correta": "Steven Spielberg"
+  },
+  {
+    "pergunta": "Qual o filme de 1994 baseado num conto de Stephen King sobre a amizade entre dois reclusos na prisão de Shawshank?",
+    "opcoes": ["Os Condenados de Shawshank", "A Fuga de Shawshank", "Prisão de Shawshank", "Os Condenados de Alcatraz"],
+    "resposta_correta": "Os Condenados de Shawshank"
+  },
+  {
+    "pergunta": "Que ator interpretou o personagem Gandalf nas trilogias 'O Senhor dos Anéis' e 'O Hobbit'?",
+    "opcoes": ["Ian McKellen", "Benedict Cumberbatch", "Patrick Stewart", "Sean Connery"],
+    "resposta_correta": "Ian McKellen"
+  },
+  {
+    "pergunta": "Qual o nome do realizador português que dirigiu 'Jaime' (1999) e 'Os Imortais' (2003)?",
+    "opcoes": ["António-Pedro Vasconcelos", "Manoel de Oliveira", "Leonel Vieira", "João César Monteiro"],
+    "resposta_correta": "António-Pedro Vasconcelos"
+  },
+  {
+    "pergunta": "Qual o filme de 1979 realizado por Francis Ford Coppola inspirado no livro 'O Coração das Trevas'?",
+    "opcoes": ["Apocalypse Now", "O Padrinho", "Apocalypse 2", "Heart of Darkness"],
+    "resposta_correta": "Apocalypse Now"
+  },
+  {
+    "pergunta": "Qual o nome da cidade fictícia onde vive Truman Burbank no filme 'The Truman Show' (1998)?",
+    "opcoes": ["Seahaven", "Gotham", "Metropolis", "Los Angeles"],
+    "resposta_correta": "Seahaven"
+  },
+  {
+    "pergunta": "Que ator interpretou o personagem Truman Burbank em 'The Truman Show'?",
+    "opcoes": ["Jim Carrey", "Adam Sandler", "Ben Stiller", "Will Smith"],
+    "resposta_correta": "Jim Carrey"
+  },
+  {
+    "pergunta": "Qual o filme de 1960 realizado por Alfred Hitchcock famoso pela cena do assassinato no duche?",
+    "opcoes": ["Psico (Psycho)", "Vertigo", "The Birds", "Rear Window"],
+    "resposta_correta": "Psico (Psycho)"
+  },
+  {
+    "pergunta": "Qual o nome do realizador mexicano que venceu o Óscar de Melhor Realizador por 'Gravidade' (2013) e 'Roma' (2018)?",
+    "opcoes": ["Alfonso Cuarón", "Guillermo del Toro", "Alejandro G. Iñárritu", "Alfonso Cuarón, mas também Cuarón"],
+    "resposta_correta": "Alfonso Cuarón"
+  },
+  {
+    "pergunta": "Qual o filme português de 2022 realizado por João Pedro Rodrigues que mistura musical e fantasia?",
+    "opcoes": ["Fogo-Fátuo", "A Gaiola Dourada", "A Herdade", "A Vida Invisível"],
+    "resposta_correta": "Fogo-Fátuo"
+  },
+  {
+    "pergunta": "Que ator interpretou o papel de Willy Wonka no filme original de 1971 'A Fantástica Fábrica de Chocolate'?",
+    "opcoes": ["Gene Wilder", "Johnny Depp", "Jack Nicholson", "Will Smith"],
+    "resposta_correta": "Gene Wilder"
+  },
+  {
+    "pergunta": "Qual o filme de 2014 realizado por Damien Chazelle sobre um jovem baterista de jazz?",
+    "opcoes": ["Whiplash - Nos Limites", "La La Land", "City of Stars", "Jazz"],
+    "resposta_correta": "Whiplash - Nos Limites"
+  }
+]
+
