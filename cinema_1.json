@@ -1,0 +1,253 @@
+[
+  {
+    "pergunta": "Quem realizou o clássico filme português 'A Canção de Lisboa' (1933)?",
+    "opcoes": ["Cottinelli Telmo", "Manoel de Oliveira", "Leonel Vieira", "João César Monteiro"],
+    "resposta_correta": "Cottinelli Telmo"
+  },
+  {
+    "pergunta": "Qual o primeiro filme totalmente animado por computador da história do cinema, lançado em 1995?",
+    "opcoes": ["Toy Story", "Shrek", "Procurando Nemo", "Monstros S.A."],
+    "resposta_correta": "Toy Story"
+  },
+  {
+    "pergunta": "Quem interpretou a personagem Jack Dawson no filme 'Titanic' (1997)?",
+    "opcoes": ["Leonardo DiCaprio", "Brad Pitt", "Tom Cruise", "Johnny Depp"],
+    "resposta_correta": "Leonardo DiCaprio"
+  },
+  {
+    "pergunta": "Qual o realizador português que trabalhou até aos 106 anos e dirigiu obras como 'Aniki-Bóbó'?",
+    "opcoes": ["Manoel de Oliveira", "João César Monteiro", "Leonel Vieira", "Ruben Alves"],
+    "resposta_correta": "Manoel de Oliveira"
+  },
+  {
+    "pergunta": "Qual o nome do ogre verde protagonista de uma famosa saga de filmes de animação da DreamWorks?",
+    "opcoes": ["Shrek", "Bichos e Monstros", "Madagascar", "Kung Fu Panda"],
+    "resposta_correta": "Shrek"
+  },
+  {
+    "pergunta": "Que ator interpretou o papel de Harry Potter nos oito filmes da saga?",
+    "opcoes": ["Daniel Radcliffe", "Rupert Grint", "Tom Felton", "Emma Watson"],
+    "resposta_correta": "Daniel Radcliffe"
+  },
+  {
+    "pergunta": "Qual o filme da Disney de 1994 que conta a história do jovem leão Simba?",
+    "opcoes": ["O Rei Leão", "Tarzan", "Aladdin", "A Pequena Sereia"],
+    "resposta_correta": "O Rei Leão"
+  },
+  {
+    "pergunta": "Quem realizou a trilogia 'O Senhor dos Anéis'?",
+    "opcoes": ["Peter Jackson", "Steven Spielberg", "James Cameron", "Christopher Nolan"],
+    "resposta_correta": "Peter Jackson"
+  },
+  {
+    "pergunta": "Qual o nome do vilão principal da trilogia original de 'Star Wars', pai de Luke Skywalker?",
+    "opcoes": ["Darth Vader", "Darth Maul", "Palpatine", "Boba Fett"],
+    "resposta_correta": "Darth Vader"
+  },
+  {
+    "pergunta": "Que atriz interpretou Rose DeWitt Bukater no filme 'Titanic' (1997)?",
+    "opcoes": ["Kate Winslet", "Natalie Portman", "Angelina Jolie", "Scarlett Johansson"],
+    "resposta_correta": "Kate Winslet"
+  },
+  {
+    "pergunta": "Qual o filme português de 1942 onde Vasco Santana pronuncia a famosa frase 'Oh Evaristo, tens cá disto?'?",
+    "opcoes": ["O Pátio das Cantigas", "A Canção de Lisboa", "Aniki", "O Pátio das Cantigas (remake)"],
+    "resposta_correta": "O Pátio das Cantigas"
+  },
+  {
+    "pergunta": "Qual o nome do famoso arqueólogo e aventureiro interpretado por Harrison Ford no cinema?",
+    "opcoes": ["Indiana Jones", "James Bond", "Jack Sparrow", "Sherlock Holmes"],
+    "resposta_correta": "Indiana Jones"
+  },
+  {
+    "pergunta": "Que realizador norte-americano dirigiu filmes como 'Tubarão', 'E.T. - O Extraterrestre' e 'Parque Jurássico'?",
+    "opcoes": ["Steven Spielberg", "James Cameron", "George Lucas", "Martin Scorsese"],
+    "resposta_correta": "Steven Spielberg"
+  },
+  {
+    "pergunta": "Qual o nome do peixe-palhaço que se perde no oceano no filme da Pixar de 2003?",
+    "opcoes": ["Nemo", "Dory", "Fluke", "Marlin"],
+    "resposta_correta": "Nemo"
+  },
+  {
+    "pergunta": "Que ator interpretou o capitão Jack Sparrow na saga 'Piratas das Caraíbas'?",
+    "opcoes": ["Johnny Depp", "Brad Pitt", "Keanu Reeves", "Orlando Bloom"],
+    "resposta_correta": "Johnny Depp"
+  },
+  {
+    "pergunta": "Qual o nome do super-herói da Marvel cuja identidade secreta é Peter Parker?",
+    "opcoes": ["Homem-Aranha (Spider-Man)", "Batman", "Superman", "Homem de Ferro"],
+    "resposta_correta": "Homem-Aranha (Spider-Man)"
+  },
+  {
+    "pergunta": "Qual o nome do super-herói da DC Comics que protege a cidade de Gotham?",
+    "opcoes": ["Batman", "Superman", "Aquaman", "Flash"],
+    "resposta_correta": "Batman"
+  },
+  {
+    "pergunta": "Em que cidade norte-americana se situa a famosa indústria cinematográfica de Hollywood?",
+    "opcoes": ["Los Angeles", "Nova Iorque", "Chicago", "San Francisco"],
+    "resposta_correta": "Los Angeles"
+  },
+  {
+    "pergunta": "Qual o nome da estatueta dourada entregue anualmente pela Academia de Artes e Ciências Cinematográficas nos EUA?",
+    "opcoes": ["Óscar", "Globo de Ouro", "Emmy", "Palma de Ouro"],
+    "resposta_correta": "Óscar"
+  },
+  {
+    "pergunta": "Que filme de 2009 realizado por James Cameron se passa no planeta Pandora e é protagonizado pelos Na'vi?",
+    "opcoes": ["Avatar", "Gravity", "Aliens", "Inception"],
+    "resposta_correta": "Avatar"
+  },
+  {
+    "pergunta": "Qual o nome do boneco de neve que adora abraços quentes no filme 'Frozen - O Reino do Gelo'?",
+    "opcoes": ["Olaf", "Sven", "Kristoff", "Marshmallow"],
+    "resposta_correta": "Olaf"
+  },
+  {
+    "pergunta": "Que ator interpretou a personagem Neo no filme de ficção científica 'The Matrix' (1999)?",
+    "opcoes": ["Keanu Reeves", "Will Smith", "Brad Pitt", "Tom Cruise"],
+    "resposta_correta": "Keanu Reeves"
+  },
+  {
+    "pergunta": "Qual o nome do realizador português que dirigiu os filmes 'Balas & Bolinhos'?",
+    "opcoes": ["Luís Ismael", "Manoel de Oliveira", "João César Monteiro", "Ruben Alves"],
+    "resposta_correta": "Luís Ismael"
+  },
+  {
+    "pergunta": "Qual o título do filme português de 2013 realizado por Ruben Alves sobre uma família de emigrantes portugueses em França?",
+    "opcoes": ["A Gaiola Dourada", "A Vida Invisível", "O Som do Mar", "A Aldeia"],
+    "resposta_correta": "A Gaiola Dourada"
+  },
+  {
+    "pergunta": "Quem compôs a famosa banda sonora de filmes como 'Star Wars', 'Harry Potter' e 'Indiana Jones'?",
+    "opcoes": ["John Williams", "Hans Zimmer", "Ennio Morricone", "Danny Elfman"],
+    "resposta_correta": "John Williams"
+  },
+    {
+    "pergunta": "Que ator interpretou o papel de Tony Stark / Homem de Ferro no Universo Cinematográfico da Marvel?",
+    "opcoes": ["Robert Downey Jr.", "Chris Evans", "Chris Hemsworth", "Mark Ruffalo"],
+    "resposta_correta": "Robert Downey Jr."
+  },
+  {
+    "pergunta": "Qual o filme musical de 1965 protagonizado por Julie Andrews sobre a família Von Trapp na Áustria?",
+    "opcoes": ["Música no Coração", "A Noviça Rebelde", "A Bela e a Fera", "Grease"],
+    "resposta_correta": "Música no Coração"
+  },
+  {
+    "pergunta": "Qual o nome do gorila gigante que escala o Empire State Building em Nova Iorque?",
+    "opcoes": ["King Kong", "Donkey Kong", "Kong", "Gorila de Nova Iorque"],
+    "resposta_correta": "King Kong"
+  },
+  {
+    "pergunta": "Que realizador criou a saga espacial 'Star Wars' (A Guerra das Estrelas)?",
+    "opcoes": ["George Lucas", "Steven Spielberg", "James Cameron", "Ridley Scott"],
+    "resposta_correta": "George Lucas"
+  },
+  {
+    "pergunta": "Qual o nome do ratinho cozinheiro protagonista do filme de animação 'Ratatui' (2007)?",
+    "opcoes": ["Remy", "Mickey", "Ratatouille", "Sebastian"],
+    "resposta_correta": "Remy"
+  },
+  {
+    "pergunta": "Que ator interpretou o pugilista Rocky Balboa no cinema?",
+    "opcoes": ["Sylvester Stallone", "Arnold Schwarzenegger", "Jean-Claude Van Damme", "Steven Seagal"],
+    "resposta_correta": "Sylvester Stallone"
+  },
+  {
+    "pergunta": "Qual o nome do robot limpadore de lixo que se apaixona por EVA num filme da Pixar de 2008?",
+    "opcoes": ["WALL-E", "R2-D2", "Baymax", "Eve"],
+    "resposta_correta": "WALL-E"
+  },
+  {
+    "pergunta": "Que atriz interpretou a personagem Hermione Granger na saga 'Harry Potter'?",
+    "opcoes": ["Emma Watson", "Evangeline Lilly", "Jennifer Lawrence", "Emma Stone"],
+    "resposta_correta": "Emma Watson"
+  },
+  {
+    "pergunta": "Qual o filme de 1993 sobre um parque temático com dinossauros clonados?",
+    "opcoes": ["Parque Jurássico (Jurassic Park)", "Jurassic World", "The Lost World", "Dino Park"],
+    "resposta_correta": "Parque Jurássico (Jurassic Park)"
+  },
+  {
+    "pergunta": "Qual o nome do comediante do cinema mudo famoso pela sua personagem 'Charlot' (O Vagabundo)?",
+    "opcoes": ["Charlie Chaplin", "Buster Keaton", "Harold Lloyd", "Stan Laurel"],
+    "resposta_correta": "Charlie Chaplin"
+  },
+  {
+    "pergunta": "Que filme português realizado por Leonel Vieira em 2015 é um remake do clássico 'O Pátio das Cantigas'?",
+    "opcoes": ["O Pátio das Cantigas", "A Família Feliz", "O Pátio Novo", "A Rua das Flores"],
+    "resposta_correta": "O Pátio das Cantigas"
+  },
+  {
+    "pergunta": "Qual o nome do brinquedo astronauta que faz par com o cowboy Woody em 'Toy Story'?",
+    "opcoes": ["Buzz Lightyear", "Star Command", "Space Ranger", "Buzz", "Astronauta"],
+    "resposta_correta": "Buzz Lightyear"
+  },
+  {
+    "pergunta": "Que ator interpretou o papel de Forrest Gump no filme homónimo de 1994?",
+    "opcoes": ["Tom Hanks", "Leonardo DiCaprio", "Brad Pitt", "Will Smith"],
+    "resposta_correta": "Tom Hanks"
+  },
+  {
+    "pergunta": "Qual o nome do filme de animação da Disney sobre uma princesa que adormece após picar o dedo num fuso?",
+    "opcoes": ["A Bela Adormecida", "Cinderela", "A Bela e a Fera", "Branca de Neve"],
+    "resposta_correta": "A Bela Adormecida"
+  },
+  {
+    "pergunta": "Qual o nome do hobbit encarregado de destruir o Um Anel na trilogia 'O Senhor dos Anéis'?",
+    "opcoes": ["Frodo Baggins", "Samwise Gamgee", "Merry Brandybuck", "Pippin Took"],
+    "resposta_correta": "Frodo Baggins"
+  },
+  {
+    "pergunta": "Que realizador britânico é conhecido como o 'Mestre do Suspense', autor de filmes como 'Psico' e 'Os Pássaros'?",
+    "opcoes": ["Alfred Hitchcock", "Christopher Nolan", "Danny Boyle", "Ridley Scott"],
+    "resposta_correta": "Alfred Hitchcock"
+  },
+  {
+    "pergunta": "Qual o nome do filme de 2023 protagonizado por Margot Robbie sobre a boneca mais famosa do mundo?",
+    "opcoes": ["Barbie", "Dollhouse", "Pink World", "Barbie Dreamhouse"],
+    "resposta_correta": "Barbie"
+  },
+  {
+    "pergunta": "Que filme de 2023 realizado por Christopher Nolan retrata a vida do criador da bomba atómica?",
+    "opcoes": ["Oppenheimer", "Atomic Age", "The Bomb", "Manhattan Project"],
+    "resposta_correta": "Oppenheimer"
+  },
+  {
+    "pergunta": "Qual o nome do monstro verde que odeia o Natal e tenta roubá-lo aos habitantes de Quemlândia?",
+    "opcoes": ["O Grinch", "Shrek", "Hulk", "Sulley"],
+    "resposta_correta": "O Grinch"
+  },
+  {
+    "pergunta": "Que ator português protagonizou filmes como 'Zona J' e 'O Crime do Padre Amaro' (2005)?",
+    "opcoes": ["Jorge Corrula", "Soraia Chaves", "Vasco Santana", "Nuno Leite"],
+    "resposta_correta": "Jorge Corrula"
+  },
+  {
+    "pergunta": "Qual o nome do festival de cinema mais prestigiado de França, onde se entrega a Palma de Ouro?",
+    "opcoes": ["Festival de Cannes", "Festival de Berlim", "Festival de Veneza", "Festival de Sundance"],
+    "resposta_correta": "Festival de Cannes"
+  },
+  {
+    "pergunta": "Qual o filme de animação de 2001 sobre monstros que assustam crianças para gerar energia na cidade de Monstrópolis?",
+    "opcoes": ["Monstros e Companhia", "Monsters, Inc.", "Monster City", "The Monsters"],
+    "resposta_correta": "Monstros e Companhia"
+  },
+  {
+    "pergunta": "Que ator interpretou o papel de Joker no filme de 2019 que lhe valeu o Óscar de Melhor Ator?",
+    "opcoes": ["Joaquin Phoenix", "Heath Ledger", "Jack Nicholson", "Jared Leto"],
+    "resposta_correta": "Joaquin Phoenix"
+  },
+  {
+    "pergunta": "Qual o nome da princesa da Disney que tem um cabelo mágico comprido e vive presa numa torre?",
+    "opcoes": ["Rapunzel (Entrelaçados)", "Cinderela", "Ariel", "Jasmine"],
+    "resposta_correta": "Rapunzel (Entrelaçados)"
+  },
+  {
+    "pergunta": "Que filme de 1982 conta a amizade entre um rapaz chamado Elliott e um extraterrestre perdido na Terra?",
+    "opcoes": ["E.T. - O Extraterrestre", "Close Encounters", "ET", "The Alien"],
+    "resposta_correta": "E.T. - O Extraterrestre"
+  }
+]
+
