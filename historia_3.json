@@ -1,0 +1,343 @@
+[
+  {
+    "pergunta": "Em que batalha de 1140 D. Afonso Henriques derrotou o seu primo Afonso VII de Leão e Castela antes do Tratado de Zamora?",
+    "opcoes": ["Torneio de Valdevez", "Batalha de Aljubarrota", "Batalha de Ourique", "Batalha de Coimbra"],
+    "resposta_correta": "Torneio de Valdevez"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro bispo de Braga após a restauração da arquidiocese em 1070, mais tarde canonizado?",
+    "opcoes": ["São Geraldo", "São Bento", "São Mamede", "São Martinho"],
+    "resposta_correta": "São Geraldo"
+  },
+  {
+    "pergunta": "Que rei português promulgou as primeiras leis gerais do reino nas Cortes de Coimbra de 1211?",
+    "opcoes": ["D. Afonso II", "D. Afonso Henriques", "D. Sancho I", "D. Dinis"],
+    "resposta_correta": "D. Afonso II"
+  },
+  {
+    "pergunta": "Qual o nome do nobre português que salvou a vida ao jovem D. Afonso Henriques na Batalha de São Mamede e foi seu aio?",
+    "opcoes": ["Egas Moniz", "D. Afonso Henriques", "D. Dinis", "D. Pedro I"],
+    "resposta_correta": "Egas Moniz"
+  },
+  {
+    "pergunta": "Em que ano D. Dinis assinou a concordata com o Papa Nicolau IV para resolver os conflitos com o clero português?",
+    "opcoes": ["1289", "1248", "1300", "1350"],
+    "resposta_correta": "1289"
+  },
+  {
+    "pergunta": "Qual o nome da ordem militar criada por D. Dinis em 1319 para absorver os bens dos Templários em Portugal?",
+    "opcoes": ["Ordem de Cristo", "Ordem de Santiago", "Ordem de Avis", "Ordem de Calatrava"],
+    "resposta_correta": "Ordem de Cristo"
+  },
+  {
+    "pergunta": "Em que batalha naval de 1384 a frota portuguesa furou o bloqueio castelhano a Lisboa no rio Tejo?",
+    "opcoes": ["Batalha Naval do Tejo", "Batalha de Aljubarrota", "Batalha de Sagres", "Batalha de Marinha"],
+    "resposta_correta": "Batalha Naval do Tejo"
+  },
+  {
+    "pergunta": "Qual o nome do jurista que defendeu os direitos do Mestre de Avis nas Cortes de Coimbra de 1385?",
+    "opcoes": ["João das Regras", "Fernão Lopes", "Gil Vicente", "D. João I"],
+    "resposta_correta": "João das Regras"
+  },
+  {
+    "pergunta": "Em que ano os portugueses conquistaram Alcácer-Ceguer, no norte de África, durante o reinado de D. Afonso V?",
+    "opcoes": ["1458", "1444", "1492", "1500"],
+    "resposta_correta": "1458"
+  },
+  {
+    "pergunta": "Qual o tratado assinado em 1479 que pôs fim à Guerra de Sucessão de Castela e reconheceu o monopólio português na Guiné?",
+    "opcoes": ["Tratado das Alcáçovas", "Tratado de Tordesilhas", "Tratado de Alcaçovas", "Tratado de Zamora"],
+    "resposta_correta": "Tratado das Alcáçovas"
+  },
+  {
+    "pergunta": "Qual o nome do navegador português que explorou a costa do Labrador e da Gronelândia em 1500?",
+    "opcoes": ["João Fernandes Lavrador", "Pedro Álvares Cabral", "Vasco da Gama", "Bartolomeu Dias"],
+    "resposta_correta": "João Fernandes Lavrador"
+  },
+  {
+    "pergunta": "Em que batalha naval de 1509 D. Francisco de Almeida derrotou uma coligação egípcio-otomana no oceano Índico?",
+    "opcoes": ["Batalha de Diu", "Batalha de Goa", "Batalha de Malaca", "Batalha de Actis"],
+    "resposta_correta": "Batalha de Diu"
+  },
+  {
+    "pergunta": "Qual o nome do cronista português que escreveu as 'Décadas da Ásia' no século XVI?",
+    "opcoes": ["João de Barros", "Fernão Lopes", "Gil Vicente", "Camões"],
+    "resposta_correta": "João de Barros"
+  },
+  {
+    "pergunta": "Em que ano os portugueses se estabeleceram oficialmente em Macau mediante acordo com as autoridades chinesas?",
+    "opcoes": ["1557", "1521", "1580", "1600"],
+    "resposta_correta": "1557"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro governador-geral do Brasil, nomeado por D. João III em 1549?",
+    "opcoes": ["Tomé de Sousa", "Duarte da Costa", "Mem de Sá", "Pedro Álvares Cabral"],
+    "resposta_correta": "Tomé de Sousa"
+  },
+  {
+    "pergunta": "Qual o nome do prior do Crato que disputou o trono português a Filipe II de Espanha em 1580?",
+    "opcoes": ["D. António, Prior do Crato", "D. João II", "D. Manuel I", "D. Sebastião"],
+    "resposta_correta": "D. António, Prior do Crato"
+  },
+  {
+    "pergunta": "Em que batalha de 1580 o Duque de Alba derrotou as forças de D. António, Prior do Crato, às portas de Lisboa?",
+    "opcoes": ["Batalha de Alcântara", "Batalha de Aljubarrota", "Batalha de Ourique", "Batalha de Coimbra"],
+    "resposta_correta": "Batalha de Alcântara"
+  },
+  {
+    "pergunta": "Qual o nome do movimento popular ocorrido em Évora em 1637 contra o aumento dos impostos impostos pela Coroa espanhola?",
+    "opcoes": ["Revolta do Manuelinho", "Revolta dos Lavradores", "Revolta das Armas", "Revolta de 1 de Janeiro"],
+    "resposta_correta": "Revolta do Manuelinho"
+  },
+  {
+    "pergunta": "Quem foi o secretário de Estado do governo espanhol em Lisboa defenestrado do Paço da Ribeira a 1 de dezembro de 1640?",
+    "opcoes": ["Miguel de Vasconcelos", "D. João IV", "Conde de Castela", "Duque de Bragança"],
+    "resposta_correta": "Miguel de Vasconcelos"
+  },
+  {
+    "pergunta": "Em que batalha de 1663 as tropas portuguesas comandadas pelo Conde de Vila Flor derrotaram D. João José de Áustria?",
+    "opcoes": ["Batalha do Ameixial", "Batalha de Aljubarrota", "Batalha de Asas", "Batalha do Buçaco"],
+    "resposta_correta": "Batalha do Ameixial"
+  },
+  {
+    "pergunta": "Qual foi a última grande batalha da Guerra da Restauração, travada em 1665 junto a Vila Viçosa?",
+    "opcoes": ["Batalha de Montes Claros", "Batalha de Aljubarrota", "Batalha de Ourique", "Batalha de Alarde"],
+    "resposta_correta": "Batalha de Montes Claros"
+  },
+  {
+    "pergunta": "Qual o tratado comercial assinado em 1703 entre Portugal e Inglaterra que ficou conhecido como o 'Tratado dos Panos e Vinhos'?",
+    "opcoes": ["Tratado de Methuen", "Tratado de Madrid", "Tratado de Lisboa", "Tratado de Alcaçovas"],
+    "resposta_correta": "Tratado de Methuen"
+  },
+    {
+    "pergunta": "Qual o tratado comercial assinado em 1703 entre Portugal e Inglaterra que ficou conhecido como o 'Tratado dos Panos e Vinhos'?",
+    "opcoes": ["Tratado de Methuen", "Tratado de Madrid", "Tratado de Lisboa", "Tratado de Alcaçovas"],
+    "resposta_correta": "Tratado de Methuen"
+  },
+  {
+    "pergunta": "Qual o nome da companhia monopolista criada pelo Marquês de Pombal em 1756 para regular a produção do vinho do Porto?",
+    "opcoes": ["Companhia Geral da Agricultura das Vinhas do Alto Douro", "Companhia Real do Vinho", "Companhia das Bodegas", "Companhia do Porto"],
+    "resposta_correta": "Companhia Geral da Agricultura das Vinhas do Alto Douro"
+  },
+  {
+    "pergunta": "Em que ano o Marquês de Pombal decretou a abolição da escravatura em Portugal continental (Metrópole)?",
+    "opcoes": ["1761", "1755", "1770", "1782"],
+    "resposta_correta": "1761"
+  },
+  {
+    "pergunta": "Qual o nome do intendente-geral da Polícia de D. Maria I que introduziu a iluminação pública em Lisboa?",
+    "opcoes": ["Pina Manique", "Duque de Lauro", "Conde de Alorna", "Marquês de Pombal"],
+    "resposta_correta": "Pina Manique"
+  },
+  {
+    "pergunta": "Qual o tratado assinado em 1801 que pôs fim à Guerra das Laranjas e cedeu Olivença a Espanha?",
+    "opcoes": ["Tratado de Badajoz", "Tratado de Madrid", "Tratado de Lisboa", "Tratado de Alcaçovas"],
+    "resposta_correta": "Tratado de Badajoz"
+  },
+  {
+    "pergunta": "Em que convenção de 1808 o exército francês de Junot capitulou perante os britânicos, permitindo a retirada francesa com os seus bens?",
+    "opcoes": ["Convenção de Sintra", "Convenção de Évora", "Tratado de Lisboa", "Acordo de Aljustrel"],
+    "resposta_correta": "Convenção de Sintra"
+  },
+  {
+    "pergunta": "Qual o nome do militar britânico que comandou e reorganizou o exército português durante a Guerra Peninsular?",
+    "opcoes": ["Marechal Beresford", "General Wellington", "Duque de Wellington", "Marshal de Ney"],
+    "resposta_correta": "Marechal Beresford"
+  },
+  {
+    "pergunta": "Em que ano ocorreu a Vilafrancada, insurreição absolutista liderada pelo infante D. Miguel?",
+    "opcoes": ["1823", "1824", "1825", "1826"],
+    "resposta_correta": "1823"
+  },
+  {
+    "pergunta": "Qual o nome da carta constitucional outorgada por D. Pedro IV em 1826?",
+    "opcoes": ["Carta Constitucional de 1826", "Lei de 1828", "Constituição de 1822", "Carta de 1830"],
+    "resposta_correta": "Carta Constitucional de 1826"
+  },
+  {
+    "pergunta": "Em que ano se deu a Revolução de Setembro em Lisboa, liderada por Passos Manuel?",
+    "opcoes": ["1836", "1834", "1830", "1840"],
+    "resposta_correta": "1836"
+  },
+  {
+    "pergunta": "Qual o nome da revolta popular feminina iniciada no Minho em 1846 contra as leis de saúde e impostos de Costa Cabral?",
+    "opcoes": ["Revolta da Maria da Fonte", "Revolta de 31 de Janeiro", "Revolta do Porto", "Revolta de 1 de Maio"],
+    "resposta_correta": "Revolta da Maria da Fonte"
+  },
+  {
+    "pergunta": "Em que ano foi abolida a pena de morte para crimes políticos em Portugal (antes da abolição para crimes civis)?",
+    "opcoes": ["1852", "1850", "1860", "1848"],
+    "resposta_correta": "1852"
+  },
+  {
+    "pergunta": "Qual o nome do partido político fundado em 1876 por Anselmo José Braamcamp resultante da fusão dos Históricos e Reformistas?",
+    "opcoes": ["Partido Progressista", "Partido Regenerador", "Partido de Centro", "Partido Liberal"],
+    "resposta_correta": "Partido Progressista"
+  },
+  {
+    "pergunta": "Em que conferência internacional de 1884–1885 Portugal perdeu o controlo da foz do rio Congo face às potências europeias?",
+    "opcoes": ["Conferência de Berlim", "Conferência de Versalhes", "Conferência de Viena", "Conferência de Londres"],
+    "resposta_correta": "Conferência de Berlim"
+  },
+  {
+    "pergunta": "Quem foi o governador-geral de Moçambique que capturou o imperador Gungunhana em Chaimite em 1895?",
+    "opcoes": ["Mouzinho de Albuquerque", "António Enrìques", "Joaquim de Jesus", "General Silva"],
+    "resposta_correta": "Mouzinho de Albuquerque"
+  },
+  {
+    "pergunta": "Qual o nome do chefe de governo que governou em ditadura administrativa com o apoio do rei D. Carlos entre 1906 e 1908?",
+    "opcoes": ["João Franco", "Afonso Costa", "Bernardino Machado", "Sidónio Pais"],
+    "resposta_correta": "João Franco"
+  },
+  {
+    "pergunta": "Quem foi o Presidente da República Portuguesa assassinado na estação do Rossio em dezembro de 1918?",
+    "opcoes": ["Sidónio Pais", "António de Oliveira Salazar", "Óscar Carmona", "Bernardino Machado"],
+    "resposta_correta": "Sidónio Pais"
+  },
+  {
+    "pergunta": "Qual o nome da tentativa de restauração da monarquia proclamada no Porto em janeiro de 1919 por Paiva Couceiro?",
+    "opcoes": ["Monarquia do Norte", "Monarquia de Abril", "Revolução de Maio", "Estado de Bragança"],
+    "resposta_correta": "Monarquia do Norte"
+  },
+  {
+    "pergunta": "Em que ano os aviadores Gago Coutinho e Sacadura Cabral realizaram a primeira travessia aérea do Atlântico Sul?",
+    "opcoes": ["1922", "1920", "1924", "1930"],
+    "resposta_correta": "1922"
+  },
+  {
+    "pergunta": "Qual o nome do tratado assinado entre Portugal e a Santa Sé em 1940 que regulou as relações entre o Estado Novo e a Igreja Católica?",
+    "opcoes": ["Concordata de 1940", "Tratado de Lisboa", "Acordo de Coimbra", "Pacto de 1933"],
+    "resposta_correta": "Concordata de 1940"
+  },
+  {
+    "pergunta": "Qual o navio de passageiros português desviado em 1961 por Henrique Galvão para denunciar a ditadura salazarista?",
+    "opcoes": ["Paquete Santa Maria", "Nau de Bragança", "Caravela de Lisboa", "Nau de Santa Maria"],
+    "resposta_correta": "Paquete Santa Maria"
+  },
+  {
+    "pergunta": "Em que ano ocorreu a crise académica de Coimbra marcada pelo pedido de palavra de Alberto Martins ao Presidente Américo Tomás?",
+    "opcoes": ["1969", "1968", "1970", "1972"],
+    "resposta_correta": "1969"
+  },
+  {
+    "pergunta": "Qual o nome do general que foi demitido do cargo de vice-chefe do Estado-Maior-General das Forças Armadas em março de 1974 após publicar 'Portugal e o Futuro'?",
+    "opcoes": ["António de Spínola", "António de Costa", "Salazar", "Óscar Carmona"],
+    "resposta_correta": "António de Spínola"
+  },
+    {
+    "pergunta": "Em que data ocorreu a tentativa de golpe contrarrevolucionário liderada por António Spínola em 1975?",
+    "opcoes": ["11 de março de 1975", "25 de abril de 1974", "11 de março de 1974", "25 de novembro de 1975"],
+    "resposta_correta": "11 de março de 1975"
+  },
+  {
+    "pergunta": "Qual o nome do período revolucionário conturbado vivido em Portugal entre 1974 e novembro de 1975?",
+    "opcoes": ["Processo Revolucionário em Curso (PREC)", "Estado Novo", "Primeira República", "Revolução de Abril"],
+    "resposta_correta": "Processo Revolucionário em Curso (PREC)"
+  },
+  {
+    "pergunta": "Em que dia de novembro de 1975 uma operação militar liderada por Ramalho Eanes pôs fim à radicalização do PREC?",
+    "opcoes": ["25 de novembro de 1975", "10 de novembro de 1975", "1 de novembro de 1975", "15 de novembro de 1975"],
+    "resposta_correta": "25 de novembro de 1975"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro-ministro português que morreu no desastre aéreo de Camarate em dezembro de 1980?",
+    "opcoes": ["Francisco Sá Carneiro", "António de Oliveira Salazar", "Mário Soares", "Aníbal Cavaco Silva"],
+    "resposta_correta": "Francisco Sá Carneiro"
+  },
+  {
+    "pergunta": "Qual o ministro da Defesa Nacional que morreu juntamente com Sá Carneiro no desastre de Camarate?",
+    "opcoes": ["Adelino Amaro da Costa", "Francisco Sá Carneiro", "António de Oliveira Salazar", "Mário Soares"],
+    "resposta_correta": "Adelino Amaro da Costa"
+  },
+  {
+    "pergunta": "Em que ano foi extinto o Conselho da Revolução através da primeira revisão constitucional?",
+    "opcoes": ["1982", "1976", "1985", "1990"],
+    "resposta_correta": "1982"
+  },
+  {
+    "pergunta": "Qual o tratado assinado em Lisboa em 2007 que reformou o funcionamento da União Europeia?",
+    "opcoes": ["Tratado de Lisboa", "Tratado de Maastricht", "Tratado de Sines", "Tratado de Évora"],
+    "resposta_correta": "Tratado de Lisboa"
+  },
+  {
+    "pergunta": "Em que ano Portugal assumiu pela primeira vez a Presidência do Conselho das Comunidades Europeias?",
+    "opcoes": ["1992", "1986", "2000", "1995"],
+    "resposta_correta": "1992"
+  },
+  {
+    "pergunta": "Qual o nome do navegador português que descobriu a ilha de Tristão da Cunha em 1506?",
+    "opcoes": ["Tristão da Cunha", "Vasco da Gama", "Pedro Álvares Cabral", "Bartolomeu Dias"],
+    "resposta_correta": "Tristão da Cunha"
+  },
+  {
+    "pergunta": "Qual o nome do padre jesuíta que se destacou na defesa dos indígenas no Brasil e nos sermões barrocos no século XVII?",
+    "opcoes": ["Padre António Vieira", "Padre Manuel da Nóbrega", "Padre José de Anchieta", "Padre Luís de Sousa"],
+    "resposta_correta": "Padre António Vieira"
+  },
+  {
+    "pergunta": "Qual o nome do matemático e cosmógrafo-mor do reino no século XVI que inventou o nónio?",
+    "opcoes": ["Pedro Nunes", "Diogo de Teive", "Pedro de Torres", "Juan de Herrera"],
+    "resposta_correta": "Pedro Nunes"
+  },
+  {
+    "pergunta": "Em que batalha de 1340 os reis D. Afonso IV de Portugal e Afonso XI de Castela derrotaram os merínidas no sul de Espanha?",
+    "opcoes": ["Batalha do Salado", "Batalha de Aljubarrota", "Batalha de Ourique", "Batalha de Navas de Tolosa"],
+    "resposta_correta": "Batalha do Salado"
+  },
+  {
+    "pergunta": "Qual o nome da rainha regente de Portugal durante a menoridade de D. Afonso VI (1656–1662)?",
+    "opcoes": ["D. Luísa de Gusmão", "D. Leonor", "D. Maria II", "D. Isabel"],
+    "resposta_correta": "D. Luísa de Gusmão"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro jornal impresso em Portugal, publicado em Lisboa em 1641?",
+    "opcoes": ["Gazeta da Restauração", "Diário de Lisboa", "O Século", "A Capital"],
+    "resposta_correta": "Gazeta da Restauração"
+  },
+  {
+    "pergunta": "Em que ano foi fundada a Academia Real das Ciências de Lisboa pelo Duque de Lafões e pelo Abade Correia da Serra?",
+    "opcoes": ["1779", "1755", "1790", "1800"],
+    "resposta_correta": "1779"
+  },
+  {
+    "pergunta": "Qual o nome da ilha açoriana que resistiu à ocupação espanhola em 1581 na Batalha da Salga?",
+    "opcoes": ["Ilha Terceira", "Ilha de São Miguel", "Ilha de Faial", "Ilha de Pico"],
+    "resposta_correta": "Ilha Terceira"
+  },
+  {
+    "pergunta": "Qual o nome do filósofo e médico português do século XVI autor de 'Colóquios dos Simples e Drogas da Índia'?",
+    "opcoes": ["Garcia de Orta", "Pedro Nunes", "Duarte Pacheco Pereira", "Fernão de Magalhães"],
+    "resposta_correta": "Garcia de Orta"
+  },
+  {
+    "pergunta": "Em que ano se realizou o primeiro recenseamento geral da população portuguesa segundo critérios modernos?",
+    "opcoes": ["1864", "1850", "1870", "1890"],
+    "resposta_correta": "1864"
+  },
+  {
+    "pergunta": "Qual o nome do arquiteto português que venceu o Prémio Pritzker em 1992?",
+    "opcoes": ["Álvaro Siza Vieira", "Eduardo Souto de Moura", "Fernando Távora", "Souto de Moura"],
+    "resposta_correta": "Álvaro Siza Vieira"
+  },
+  {
+    "pergunta": "Qual o nome do arquiteto português que venceu o Prémio Pritzker em 2011?",
+    "opcoes": ["Eduardo Souto de Moura", "Álvaro Siza Vieira", "João Lourenço", "Carrilho da Graça"],
+    "resposta_correta": "Eduardo Souto de Moura"
+  },
+  {
+    "pergunta": "Em que ano o tratado de adesão de Portugal e Espanha à CEE entrou oficialmente em vigor (1 de janeiro)?",
+    "opcoes": ["1986", "1984", "1988", "1990"],
+    "resposta_correta": "1986"
+  },
+  {
+    "pergunta": "Qual o nome do rei português que abdicou do trono em 1826 a favor da sua filha D. Maria da Glória?",
+    "opcoes": ["D. Pedro IV", "D. Miguel", "D. João VI", "D. Fernando I"],
+    "resposta_correta": "D. Pedro IV"
+  }
+]
+
+
+
+
+
+

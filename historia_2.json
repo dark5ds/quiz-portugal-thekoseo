@@ -1,7 +1,7 @@
 [
   {
     "pergunta": "Em que batalha de 1128 D. Afonso Henriques derrotou as forças da sua mãe, D. Teresa?",
-    "opcoes": ["Batalha de São Mamede", "Batalha de Aljubarro", "Batalha de Coimbra", "Batalha de Alarde"],
+    "opcoes": ["Batalha de São Mamede", "Batalha de Aljubarrota", "Batalha de Coimbra", "Batalha de Alarde"],
     "resposta_correta": "Batalha de São Mamede"
   },
   {
@@ -40,7 +40,7 @@
     "resposta_correta": "Mestre de Avis (futuro D. João I)"
   },
   {
-    "pergunta": "Em que ano foi assinada a Aliança Luso-Britânica (Tratado de Windsor), a mais antiga aliança diplomática ainda em vigor?",
+    "pergunta": "Em que ano foi assinada a Aliança Luso-Britânica (Tratado de Windsor)?",
     "opcoes": ["1386", "1375", "1415", "1586"],
     "resposta_correta": "1386"
   },
@@ -85,7 +85,7 @@
     "resposta_correta": "D. João IV"
   },
   {
-    "pergunta": "Qual o nome da primeira dinastia a governar Portugal após a Restauração da Independência em 1640?",
+    "pergunta": "Qual o nome da dinastia que governou Portugal após a Restauração da Independência em 1640?",
     "opcoes": ["Dinastia de Bragança", "Dinastia de Avis", "Dinastia de Aviz", "Dinastia de Borgonha"],
     "resposta_correta": "Dinastia de Bragança"
   },
@@ -124,7 +124,7 @@
     "opcoes": ["1822", "1825", "1830", "1840"],
     "resposta_correta": "1822"
   },
-  {
+    {
     "pergunta": "Que dois irmãos se enfrentaram na Guerra Civil Portuguesa (1832–1834) entre liberais e absolutistas?",
     "opcoes": ["D. Pedro IV e D. Miguel", "D. João I e D. Afonso", "D. Pedro V e D. Miguel", "D. Afonso IV e D. Pedro"],
     "resposta_correta": "D. Pedro IV e D. Miguel"
@@ -136,8 +136,8 @@
   },
   {
     "pergunta": "Em que ano foi abolida a pena de morte para crimes civis em Portugal?",
-    "resposta_correta": "1867",
-    "opcoes": ["1867", "1850", "1880", "1900"]
+    "opcoes": ["1867", "1850", "1880", "1900"],
+    "resposta_correta": "1867"
   },
   {
     "pergunta": "Em que ano a escravatura foi totalmente abolida em todos os territórios portugueses?",
@@ -146,8 +146,8 @@
   },
   {
     "pergunta": "Qual o nome do ultimato britânico de 1890 que obrigou Portugal a retirar-se dos territórios entre Angola e Moçambique?",
-    "opcoes": ["Ultimato Britânico (Mapa Cor-de-Rosa)", "Tratado de Londres", "Acordo de Berlim", "Pacto de Maputo"],
-    "resposta_correta": "Ultimato Britânico (Mapa Cor-de-Rosa)"
+    "opcoes": ["Ultimato Britânico", "Tratado de Londres", "Acordo de Berlim", "Pacto de Maputo"],
+    "resposta_correta": "Ultimato Britânico"
   },
   {
     "pergunta": "Em que ano ocorreu o Regicídio em Lisboa, onde foram assassinados o rei D. Carlos e o príncipe D. Luís Filipe?",
@@ -185,7 +185,7 @@
     "resposta_correta": "1933"
   },
   {
-    "pergunta": "Qual o nome da organização juvenil obrigatória criada pelo Estado Novo em 1936?",
+    "pergunta": "Qual o nome da organização juvenil criada pelo Estado Novo em 1936?",
     "opcoes": ["Mocidade Portuguesa", "Legião Portuguesa", "Cruz Vermelha", "Mocidade Republicana"],
     "resposta_correta": "Mocidade Portuguesa"
   },
@@ -195,7 +195,7 @@
     "resposta_correta": "1940"
   },
   {
-    "pergunta": "Quem foi o general conhecido como 'General sem Medo' que se candidatou à Presidência da República em 1958 contra o regime?",
+    "pergunta": "Quem foi o general conhecido como 'General sem Medo' que se candidatou à Presidência da República em 1958?",
     "opcoes": ["Humberto Delgado", "António de Spínola", "Salazar", "Óscar Carmona"],
     "resposta_correta": "Humberto Delgado"
   },
@@ -225,9 +225,9 @@
     "resposta_correta": "Mário Soares"
   },
     {
-    "pergunta": "Qual o nome do primeiro partido político a vencer eleições legislativas com maioria absoluta em Portugal (1987)?",
-    "opcoes": ["Partido Social Democrata (PSD)", "Partido Socialista (PS)", "Bloco de Esquerda", "CDU"],
-    "resposta_correta": "Partido Social Democrata (PSD), liderado por Cavaco Silva"
+    "pergunta": "Quem liderava o PSD quando o partido conquistou a primeira maioria absoluta em eleições legislativas em 1987?",
+    "opcoes": ["Aníbal Cavaco Silva", "Duarte Amado", "Marcelo Rebelo de Sousa", "Passos Coelho"],
+    "resposta_correta": "Aníbal Cavaco Silva"
   },
   {
     "pergunta": "Em que ano o escritor português José Saramago venceu o Prémio Nobel da Literatura?",
@@ -245,14 +245,9 @@
     "resposta_correta": "2004"
   },
   {
-    "pergunta": "Qual o navegador português que explorou a costa da América do Norte (Terra Nova) no início do século XVI?",
+    "pergunta": "Qual o navegador português que explorou a costa da Terra Nova (América do Norte) no início do século XVI?",
     "opcoes": ["Gaspar Corte-Real", "Pedro Álvares Cabral", "Vasco da Gama", "Bartolomeu Dias"],
     "resposta_correta": "Gaspar Corte-Real"
-  },
-  {
-    "pergunta": "Qual o navegador português que descobriu a ilha de Santa Helena em 1502?",
-    "opcoes": ["João da Nova", "Diogo Cão", "Gil Eanes", "Vasco da Gama"],
-    "resposta_correta": "João da Nova"
   },
   {
     "pergunta": "Em que cidade portuguesa nasceu o Infante D. Henrique em 1394?",
@@ -270,14 +265,14 @@
     "resposta_correta": "Gil Vicente"
   },
   {
-    "pergunta": "Em que ano se deu a restauração do ensino e a reforma da Universidade de Coimbra pelo Marquês de Pombal?",
-    "opcoes": ["1772", "1755", "1760", "1780"],
-    "resposta_correta": "1772"
+    "pergunta": "Em que ano o Marquês de Pombal decretou a expulsão dos Jesuítas de Portugal?",
+    "opcoes": ["1759", "1745", "1763", "1780"],
+    "resposta_correta": "1759"
   },
   {
-    "pergunta": "Qual o nome da primeira linha de caminho de ferro inaugurada em Portugal em 1856 (ligando Lisboa ao Carregado)?",
-    "opcoes": ["Linha do Leste (Caminho de Ferro do Leste)", "Linha do Norte", "Linha do Douro", "Linha do Tejo"],
-    "resposta_correta": "Linha do Leste (Caminho de Ferro do Leste)"
+    "pergunta": "Qual o nome da primeira linha de caminho de ferro inaugurada em Portugal em 1856, ligando Lisboa ao Carregado?",
+    "opcoes": ["Linha do Leste", "Linha do Norte", "Linha do Douro", "Linha do Tejo"],
+    "resposta_correta": "Linha do Leste"
   },
   {
     "pergunta": "Que político português do século XIX ficou ligado ao movimento da 'Regeneração' e às grandes obras públicas?",
@@ -300,7 +295,7 @@
     "resposta_correta": "Acordo do Alvor"
   },
   {
-    "pergunta": "Em que ano a cidade do Porto foi Capital Europeia da Cultura (juntamente com Roterdão)?",
+    "pergunta": "Em que ano a cidade do Porto foi Capital Europeia da Cultura pela primeira vez?",
     "opcoes": ["2001", "1994", "2012", "2008"],
     "resposta_correta": "2001"
   },
@@ -310,30 +305,38 @@
     "resposta_correta": "1994"
   },
   {
-    "pergunta": "Qual o nome do tratadista e arquiteto que projetou o traçado geométrico da Baixa Pombalina após 1755?",
-    "opcoes": ["Eugénio dos Santos (com Carlos Mardel)", "Manuel da Maia", "Carlos Mardel (solo)", "Pedro de Castelo Branco"],
-    "resposta_correta": "Eugénio dos Santos (com Carlos Mardel)"
+    "pergunta": "Qual o nome do arquiteto principal que projetou o traçado geométrico da Baixa Pombalina após 1755?",
+    "opcoes": ["Eugénio dos Santos", "Manuel da Maia", "Carlos Mardel", "Pedro de Castelo Branco"],
+    "resposta_correta": "Eugénio dos Santos"
   },
   {
-    "pergunta": "Que ilha atlântica foi usada como local de exílio para o rei D. Manuel II após 1910 (antes de seguir para Inglaterra)?",
-    "opcoes": ["Gibraltar (após partir da Ericeira)", "Madeira", "Açores", "Berlengas"],
-    "resposta_correta": "Gibraltar (após partir da Ericeira)"
-  },
-  {
-    "pergunta": "Em que vila portuguesa embarcou a família real e, mais tarde, D. Manuel II rumo ao exílio?",
-    "opcoes": ["Ericeira (D. Manuel II) / Belém (Família Real em 1807)", "Setúbal", "Cascais", "Sintra"],
-    "resposta_correta": "Ericeira (D. Manuel II) / Belém (Família Real em 1807)"
+    "pergunta": "Em que vila portuguesa embarcou o rei D. Manuel II rumo ao exílio a 5 de outubro de 1910?",
+    "opcoes": ["Ericeira", "Cascais", "Sintra", "Setúbal"],
+    "resposta_correta": "Ericeira"
   },
   {
     "pergunta": "Qual o nome da batalha de 1139 onde D. Afonso Henriques terá sido aclamado rei pelos seus soldados?",
-    "opcoes": ["Batalha de Ourique", "Batalha de Aljubarrota", "Batalha de Alarde", "Batalha de Asas"],
+    "opcoes": ["Batalha de Ourique", "Batalha de Aljubarrota", "Batalha de Asas", "Batalha de Alarde"],
     "resposta_correta": "Batalha de Ourique"
   },
   {
     "pergunta": "Qual o cognome do rei D. Afonso IV, pai de D. Pedro I?",
     "opcoes": ["O Bravo", "O Poderoso", "O Justo", "O Temível"],
     "resposta_correta": "O Bravo"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro jornal diário publicado em Portugal (fundado em 1864 por Eduardo Coelho)?",
+    "opcoes": ["Diário de Notícias", "A Capital", "O Século", "Diário de Lisboa"],
+    "resposta_correta": "Diário de Notícias"
+  },
+  {
+    "pergunta": "Qual o nome da linha defensiva construída a norte de Lisboa para travar as tropas de Napoleão em 1810?",
+    "opcoes": ["Linhas de Torres Vedras", "Linhas do Douro", "Linhas de Alentejo", "Linhas de Sintra"],
+    "resposta_correta": "Linhas de Torres Vedras"
   }
 ]
+
+
+
 
 
