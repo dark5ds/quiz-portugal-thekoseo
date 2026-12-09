@@ -1,0 +1,339 @@
+[
+  {
+    "pergunta": "Em que batalha de 1128 D. Afonso Henriques derrotou as forças da sua mãe, D. Teresa?",
+    "opcoes": ["Batalha de São Mamede", "Batalha de Aljubarro", "Batalha de Coimbra", "Batalha de Alarde"],
+    "resposta_correta": "Batalha de São Mamede"
+  },
+  {
+    "pergunta": "Qual o tratado assinado em 1143 em que o rei de Leão reconheceu a independência de Portugal?",
+    "opcoes": ["Tratado de Zamora", "Tratado de Alcaçovas", "Tratado de Tordesilhas", "Tratado de Évora"],
+    "resposta_correta": "Tratado de Zamora"
+  },
+  {
+    "pergunta": "Qual o Papa que reconheceu oficialmente a independência de Portugal através da bula Manifestis Probatum em 1179?",
+    "opcoes": ["Papa Alexandre III", "Papa Leão X", "Papa Inocêncio III", "Papa Clemente V"],
+    "resposta_correta": "Papa Alexandre III"
+  },
+  {
+    "pergunta": "Que rei português conquistou definitivamente o Algarve aos mouros em 1249?",
+    "opcoes": ["D. Afonso III", "D. Afonso Henriques", "D. Sancho I", "D. Dinis"],
+    "resposta_correta": "D. Afonso III"
+  },
+  {
+    "pergunta": "Qual o nome do tratado de 1297 que fixou as fronteiras continentais de Portugal com Castela?",
+    "opcoes": ["Tratado de Alcanizes", "Tratado de Lisboa", "Tratado de Alcaçovas", "Tratado de Badajoz"],
+    "resposta_correta": "Tratado de Alcanizes"
+  },
+  {
+    "pergunta": "Que rei português ficou conhecido como 'O Justiceiro' ou 'O Cruel'?",
+    "opcoes": ["D. Pedro I", "D. Afonso Henriques", "D. João I", "D. Fernando I"],
+    "resposta_correta": "D. Pedro I"
+  },
+  {
+    "pergunta": "Qual o nome da filha de D. Fernando I cujo casamento com o rei de Castela desencadeou a crise de 1383–1385?",
+    "opcoes": ["D. Beatriz", "D. Constança", "D. Mafalda", "D. Sancha"],
+    "resposta_correta": "D. Beatriz"
+  },
+  {
+    "pergunta": "Quem era o líder da revolta popular em Lisboa que matou o Conde Andeiro em 1383?",
+    "opcoes": ["Mestre de Avis (futuro D. João I)", "Condado de Barcelos", "D. João I", "Infante D. Henrique"],
+    "resposta_correta": "Mestre de Avis (futuro D. João I)"
+  },
+  {
+    "pergunta": "Em que ano foi assinada a Aliança Luso-Britânica (Tratado de Windsor), a mais antiga aliança diplomática ainda em vigor?",
+    "opcoes": ["1386", "1375", "1415", "1586"],
+    "resposta_correta": "1386"
+  },
+  {
+    "pergunta": "Qual o nome do navegador português que dobrou o Cabo Bojador em 1434?",
+    "opcoes": ["Gil Eanes", "Vasco da Gama", "Bartolomeu Dias", "Pedro Álvares Cabral"],
+    "resposta_correta": "Gil Eanes"
+  },
+  {
+    "pergunta": "Qual o navegador português que atingiu a foz do rio Zaire (Congo) em 1482?",
+    "opcoes": ["Diogo Cão", "Bartolomeu Dias", "Vasco da Gama", "Pedro Álvares Cabral"],
+    "resposta_correta": "Diogo Cão"
+  },
+  {
+    "pergunta": "Quem foi o primeiro vice-rei da Índia Portuguesa, nomeado por D. Manuel I em 1505?",
+    "opcoes": ["D. Francisco de Almeida", "Afonso de Albuquerque", "Vasco da Gama", "Pedro Álvares Cabral"],
+    "resposta_correta": "D. Francisco de Almeida"
+  },
+  {
+    "pergunta": "Que governador da Índia Portuguesa conquistou Goa (1510) e Malaca (1511)?",
+    "opcoes": ["Afonso de Albuquerque", "Vasco da Gama", "Francisco de Almeida", "Pedro Álvares Cabral"],
+    "resposta_correta": "Afonso de Albuquerque"
+  },
+  {
+    "pergunta": "Em que ano a Inquisição foi oficialmente estabelecida em Portugal por D. João III?",
+    "opcoes": ["1536", "1510", "1544", "1580"],
+    "resposta_correta": "1536"
+  },
+  {
+    "pergunta": "Qual o nome do cardeal-rei que sucedeu a D. Sebastião em 1578 antes da União Ibérica?",
+    "opcoes": ["Cardeal D. Henrique", "D. Sebastião", "D. João III", "Cardeal de Castela"],
+    "resposta_correta": "Cardeal D. Henrique"
+  },
+  {
+    "pergunta": "Qual o nome do primeiro rei espanhol da Dinastia Filipina a governar Portugal em 1580?",
+    "opcoes": ["Filipe I de Portugal (Filipe II de Espanha)", "D. João III", "D. Sebastião", "D. Henrique"],
+    "resposta_correta": "Filipe I de Portugal (Filipe II de Espanha)"
+  },
+  {
+    "pergunta": "Quem foi o duque aclamado rei de Portugal após a revolta de 1 de dezembro de 1640?",
+    "opcoes": ["D. João IV", "D. Sebastião", "D. João V", "D. Afonso VI"],
+    "resposta_correta": "D. João IV"
+  },
+  {
+    "pergunta": "Qual o nome da primeira dinastia a governar Portugal após a Restauração da Independência em 1640?",
+    "opcoes": ["Dinastia de Bragança", "Dinastia de Avis", "Dinastia de Aviz", "Dinastia de Borgonha"],
+    "resposta_correta": "Dinastia de Bragança"
+  },
+  {
+    "pergunta": "Em que ano a Espanha reconheceu oficialmente a independência de Portugal após a Guerra da Restauração?",
+    "opcoes": ["1668", "1640", "1654", "1701"],
+    "resposta_correta": "1668"
+  },
+  {
+    "pergunta": "Que rei português mandou construir o Palácio Nacional de Mafra com o ouro vindo do Brasil?",
+    "opcoes": ["D. João V", "D. João IV", "D. Pedro II", "D. José I"],
+    "resposta_correta": "D. João V"
+  },
+  {
+    "pergunta": "Qual o nome da família nobre executada em 1759 acusada de tentar assassinar o rei D. José I?",
+    "opcoes": ["Família Távora", "Família Bragança", "Família Alba", "Família Coimbra"],
+    "resposta_correta": "Família Távora"
+  },
+  {
+    "pergunta": "Qual o nome da primeira rainha reinante de Portugal, filha de D. José I?",
+    "opcoes": ["D. Maria I", "D. Isabel de Coimbra", "D. Maria II", "D. Leonor"],
+    "resposta_correta": "D. Maria I"
+  },
+  {
+    "pergunta": "Em que batalha de 1810 o exército anglo-luso comandado por Wellington travou a terceira invasão francesa em Portugal?",
+    "opcoes": ["Batalha do Buçaco", "Batalha de Aljubarrota", "Batalha de Asas", "Batalha de Bussaco"],
+    "resposta_correta": "Batalha do Buçaco"
+  },
+  {
+    "pergunta": "Em que cidade portuguesa teve início a Revolução Liberal de 24 de agosto de 1820?",
+    "opcoes": ["Porto", "Lisboa", "Coimbra", "Braga"],
+    "resposta_correta": "Porto"
+  },
+  {
+    "pergunta": "Em que ano foi aprovada a primeira Constituição Portuguesa?",
+    "opcoes": ["1822", "1825", "1830", "1840"],
+    "resposta_correta": "1822"
+  },
+  {
+    "pergunta": "Que dois irmãos se enfrentaram na Guerra Civil Portuguesa (1832–1834) entre liberais e absolutistas?",
+    "opcoes": ["D. Pedro IV e D. Miguel", "D. João I e D. Afonso", "D. Pedro V e D. Miguel", "D. Afonso IV e D. Pedro"],
+    "resposta_correta": "D. Pedro IV e D. Miguel"
+  },
+  {
+    "pergunta": "Qual a convenção assinada em 1834 que pôs fim à Guerra Civil Portuguesa?",
+    "opcoes": ["Convenção de Évora Monte", "Tratado de Lisboa", "Pacto de Coimbra", "Acordo de Porto"],
+    "resposta_correta": "Convenção de Évora Monte"
+  },
+  {
+    "pergunta": "Em que ano foi abolida a pena de morte para crimes civis em Portugal?",
+    "resposta_correta": "1867",
+    "opcoes": ["1867", "1850", "1880", "1900"]
+  },
+  {
+    "pergunta": "Em que ano a escravatura foi totalmente abolida em todos os territórios portugueses?",
+    "opcoes": ["1869", "1850", "1875", "1890"],
+    "resposta_correta": "1869"
+  },
+  {
+    "pergunta": "Qual o nome do ultimato britânico de 1890 que obrigou Portugal a retirar-se dos territórios entre Angola e Moçambique?",
+    "opcoes": ["Ultimato Britânico (Mapa Cor-de-Rosa)", "Tratado de Londres", "Acordo de Berlim", "Pacto de Maputo"],
+    "resposta_correta": "Ultimato Britânico (Mapa Cor-de-Rosa)"
+  },
+  {
+    "pergunta": "Em que ano ocorreu o Regicídio em Lisboa, onde foram assassinados o rei D. Carlos e o príncipe D. Luís Filipe?",
+    "opcoes": ["1908", "1910", "1918", "1926"],
+    "resposta_correta": "1908"
+  },
+  {
+    "pergunta": "Quem foi o último rei de Portugal antes da Implantação da República em 1910?",
+    "opcoes": ["D. Manuel II", "D. Afonso XIII", "D. Carlos I", "D. João de Bragança"],
+    "resposta_correta": "D. Manuel II"
+  },
+  {
+    "pergunta": "Quem presidiu ao Governo Provisório da República Portuguesa logo após 5 de outubro de 1910?",
+    "opcoes": ["Teófilo Braga", "Bernardino Machado", "Sidónio Pais", "Afonso Costa"],
+    "resposta_correta": "Teófilo Braga"
+  },
+  {
+    "pergunta": "Em que ano Portugal entrou oficialmente na Primeira Guerra Mundial ao lado dos Aliados?",
+    "opcoes": ["1916", "1914", "1917", "1918"],
+    "resposta_correta": "1916"
+  },
+  {
+    "pergunta": "Em que batalha de abril de 1918 o Corpo Expedicionário Português sofreu pesadas baixas na Flandres?",
+    "opcoes": ["Batalha de La Lys", "Batalha do Somme", "Batalha de Verdun", "Batalha de Passchendaele"],
+    "resposta_correta": "Batalha de La Lys"
+  },
+  {
+    "pergunta": "Quem liderou o golpe militar de 28 de maio de 1926 em Braga que pôs fim à Primeira República?",
+    "opcoes": ["General Gomes da Costa", "General Norton de Matos", "General Óscar Carmona", "General Sidónio Pais"],
+    "resposta_correta": "General Gomes da Costa"
+  },
+  {
+    "pergunta": "Em que ano foi aprovada a Constituição que deu origem oficial ao Estado Novo?",
+    "opcoes": ["1933", "1926", "1937", "1940"],
+    "resposta_correta": "1933"
+  },
+  {
+    "pergunta": "Qual o nome da organização juvenil obrigatória criada pelo Estado Novo em 1936?",
+    "opcoes": ["Mocidade Portuguesa", "Legião Portuguesa", "Cruz Vermelha", "Mocidade Republicana"],
+    "resposta_correta": "Mocidade Portuguesa"
+  },
+  {
+    "pergunta": "Em que ano se realizou a Exposição do Mundo Português em Belém, Lisboa?",
+    "opcoes": ["1940", "1938", "1945", "1950"],
+    "resposta_correta": "1940"
+  },
+  {
+    "pergunta": "Quem foi o general conhecido como 'General sem Medo' que se candidatou à Presidência da República em 1958 contra o regime?",
+    "opcoes": ["Humberto Delgado", "António de Spínola", "Salazar", "Óscar Carmona"],
+    "resposta_correta": "Humberto Delgado"
+  },
+  {
+    "pergunta": "Em que ano teve início a Guerra Colonial Portuguesa em Angola?",
+    "opcoes": ["1961", "1959", "1963", "1965"],
+    "resposta_correta": "1961"
+  },
+  {
+    "pergunta": "Qual o nome do movimento de capitães que planeou e executou a Revolução de 25 de Abril de 1974?",
+    "opcoes": ["Movimento das Forças Armadas (MFA)", "Movimento das Forças de Liberdade", "MFA (Movimento de Abril)", "Comissão de Salvação Nacional"],
+    "resposta_correta": "Movimento das Forças Armadas (MFA)"
+  },
+  {
+    "pergunta": "Quem foi o general que presidiu à Junta de Salvação Nacional logo após o 25 de Abril de 1974?",
+    "opcoes": ["António de Spínola", "António de Costa", "Salazar", "Óscar Carmona"],
+    "resposta_correta": "António de Spínola"
+  },
+  {
+    "pergunta": "Em que ano foi aprovada a atual Constituição da República Portuguesa?",
+    "opcoes": ["1976", "1974", "1982", "1986"],
+    "resposta_correta": "1976"
+  },
+  {
+    "pergunta": "Quem foi o primeiro-ministro que assinou o Tratado de Adesão de Portugal à CEE nos Jerónimos em 1985?",
+    "opcoes": ["Mário Soares", "Aníbal Cavaco Silva", "Edgar Cardoso", "Francisco Sá Carneiro"],
+    "resposta_correta": "Mário Soares"
+  },
+    {
+    "pergunta": "Qual o nome do primeiro partido político a vencer eleições legislativas com maioria absoluta em Portugal (1987)?",
+    "opcoes": ["Partido Social Democrata (PSD)", "Partido Socialista (PS)", "Bloco de Esquerda", "CDU"],
+    "resposta_correta": "Partido Social Democrata (PSD), liderado por Cavaco Silva"
+  },
+  {
+    "pergunta": "Em que ano o escritor português José Saramago venceu o Prémio Nobel da Literatura?",
+    "opcoes": ["1998", "1994", "2002", "1990"],
+    "resposta_correta": "1998"
+  },
+  {
+    "pergunta": "Qual o nome do médico português que venceu o Prémio Nobel da Medicina em 1949?",
+    "opcoes": ["Egas Moniz", "Ricardo Reis", "Fernando Pessoa", "Abel Salazar"],
+    "resposta_correta": "Egas Moniz"
+  },
+  {
+    "pergunta": "Em que ano se disputou em Portugal o Campeonato Europeu de Futebol (Euro 2004)?",
+    "opcoes": ["2004", "2008", "2012", "2000"],
+    "resposta_correta": "2004"
+  },
+  {
+    "pergunta": "Qual o navegador português que explorou a costa da América do Norte (Terra Nova) no início do século XVI?",
+    "opcoes": ["Gaspar Corte-Real", "Pedro Álvares Cabral", "Vasco da Gama", "Bartolomeu Dias"],
+    "resposta_correta": "Gaspar Corte-Real"
+  },
+  {
+    "pergunta": "Qual o navegador português que descobriu a ilha de Santa Helena em 1502?",
+    "opcoes": ["João da Nova", "Diogo Cão", "Gil Eanes", "Vasco da Gama"],
+    "resposta_correta": "João da Nova"
+  },
+  {
+    "pergunta": "Em que cidade portuguesa nasceu o Infante D. Henrique em 1394?",
+    "opcoes": ["Porto", "Lisboa", "Coimbra", "Braga"],
+    "resposta_correta": "Porto"
+  },
+  {
+    "pergunta": "Qual o nome do cronista-mor do reino que escreveu as crónicas de D. Pedro I, D. Fernando e D. João I?",
+    "opcoes": ["Fernão Lopes", "Gil Vicente", "Camões", "Sá de Miranda"],
+    "resposta_correta": "Fernão Lopes"
+  },
+  {
+    "pergunta": "Qual o dramaturgo português considerado o 'Pai do Teatro Português' no século XVI?",
+    "opcoes": ["Gil Vicente", "António Ferreira", "Sá de Miranda", "Padre António Vieira"],
+    "resposta_correta": "Gil Vicente"
+  },
+  {
+    "pergunta": "Em que ano se deu a restauração do ensino e a reforma da Universidade de Coimbra pelo Marquês de Pombal?",
+    "opcoes": ["1772", "1755", "1760", "1780"],
+    "resposta_correta": "1772"
+  },
+  {
+    "pergunta": "Qual o nome da primeira linha de caminho de ferro inaugurada em Portugal em 1856 (ligando Lisboa ao Carregado)?",
+    "opcoes": ["Linha do Leste (Caminho de Ferro do Leste)", "Linha do Norte", "Linha do Douro", "Linha do Tejo"],
+    "resposta_correta": "Linha do Leste (Caminho de Ferro do Leste)"
+  },
+  {
+    "pergunta": "Que político português do século XIX ficou ligado ao movimento da 'Regeneração' e às grandes obras públicas?",
+    "opcoes": ["Fontes Pereira de Melo", "Mouzinho da Silveira", "Passos Manuel", "Sá da Bandeira"],
+    "resposta_correta": "Fontes Pereira de Melo"
+  },
+  {
+    "pergunta": "Qual o nome da revolta republicana falhada ocorrida no Porto a 31 de janeiro de 1891?",
+    "opcoes": ["Revolta de 31 de Janeiro", "Revolta de 14 de Maio", "Revolta da Madeira", "Revolta da Covadilha"],
+    "resposta_correta": "Revolta de 31 de Janeiro"
+  },
+  {
+    "pergunta": "Quem foi o Presidente da República Portuguesa durante a maior parte do Estado Novo (1926–1951)?",
+    "opcoes": ["Óscar Carmona", "Sidónio Pais", "António de Oliveira Salazar", "Bernardino Machado"],
+    "resposta_correta": "Óscar Carmona"
+  },
+  {
+    "pergunta": "Qual o nome do acordo assinado em 1975 que estabeleceu o processo de independência de Angola?",
+    "opcoes": ["Acordo do Alvor", "Acordo de Lisboa", "Tratado de Alcaçovas", "Tratado de Tordesilhas"],
+    "resposta_correta": "Acordo do Alvor"
+  },
+  {
+    "pergunta": "Em que ano a cidade do Porto foi Capital Europeia da Cultura (juntamente com Roterdão)?",
+    "opcoes": ["2001", "1994", "2012", "2008"],
+    "resposta_correta": "2001"
+  },
+  {
+    "pergunta": "Em que ano Lisboa foi Capital Europeia da Cultura?",
+    "opcoes": ["1994", "2001", "2012", "2015"],
+    "resposta_correta": "1994"
+  },
+  {
+    "pergunta": "Qual o nome do tratadista e arquiteto que projetou o traçado geométrico da Baixa Pombalina após 1755?",
+    "opcoes": ["Eugénio dos Santos (com Carlos Mardel)", "Manuel da Maia", "Carlos Mardel (solo)", "Pedro de Castelo Branco"],
+    "resposta_correta": "Eugénio dos Santos (com Carlos Mardel)"
+  },
+  {
+    "pergunta": "Que ilha atlântica foi usada como local de exílio para o rei D. Manuel II após 1910 (antes de seguir para Inglaterra)?",
+    "opcoes": ["Gibraltar (após partir da Ericeira)", "Madeira", "Açores", "Berlengas"],
+    "resposta_correta": "Gibraltar (após partir da Ericeira)"
+  },
+  {
+    "pergunta": "Em que vila portuguesa embarcou a família real e, mais tarde, D. Manuel II rumo ao exílio?",
+    "opcoes": ["Ericeira (D. Manuel II) / Belém (Família Real em 1807)", "Setúbal", "Cascais", "Sintra"],
+    "resposta_correta": "Ericeira (D. Manuel II) / Belém (Família Real em 1807)"
+  },
+  {
+    "pergunta": "Qual o nome da batalha de 1139 onde D. Afonso Henriques terá sido aclamado rei pelos seus soldados?",
+    "opcoes": ["Batalha de Ourique", "Batalha de Aljubarrota", "Batalha de Alarde", "Batalha de Asas"],
+    "resposta_correta": "Batalha de Ourique"
+  },
+  {
+    "pergunta": "Qual o cognome do rei D. Afonso IV, pai de D. Pedro I?",
+    "opcoes": ["O Bravo", "O Poderoso", "O Justo", "O Temível"],
+    "resposta_correta": "O Bravo"
+  }
+]
+
+
