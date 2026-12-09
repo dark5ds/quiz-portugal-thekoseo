@@ -1,0 +1,339 @@
+[
+  {
+    "pergunta": "Quantos jogadores de cada equipa estão em campo durante um jogo de futebol oficial?",
+    "opcoes": ["10", "11", "12", "9"],
+    "resposta_correta": "11"
+  },
+  {
+    "pergunta": "Em que ano Portugal conquistou o seu primeiro Campeonato da Europa de Futebol (Euro)?",
+    "opcoes": ["2004", "2012", "2016", "2020"],
+    "resposta_correta": "2016"
+  },
+  {
+    "pergunta": "Qual o jogador português que venceu cinco vezes a Bola de Ouro?",
+    "opcoes": ["Eusébio", "Cristiano Ronaldo", "Luis Figo", "Pauleta"],
+    "resposta_correta": "Cristiano Ronaldo"
+  },
+  {
+    "pergunta": "Qual o nome do estádio onde joga habitualmente o Sport Lisboa e Benfica?",
+    "opcoes": ["Estádio do Dragão", "Estádio José Alvalade", "Estádio da Luz", "Estádio do Bessa"],
+    "resposta_correta": "Estádio da Luz"
+  },
+  {
+    "pergunta": "Qual o nome do estádio onde joga habitualmente o Futebol Clube do Porto?",
+    "opcoes": ["Estádio do Dragão", "Estádio da Luz", "Estádio José Alvalade", "Estádio do Bessa"],
+    "resposta_correta": "Estádio do Dragão"
+  },
+  {
+    "pergunta": "Qual o nome do estádio onde joga habitualmente o Sporting Clube de Portugal?",
+    "opcoes": ["Estádio da Luz", "Estádio do Dragão", "Estádio José Alvalade", "Estádio do Bessa"],
+    "resposta_correta": "Estádio José Alvalade"
+  },
+  {
+    "pergunta": "Qual a cor principal do equipamento da Seleção Nacional Portuguesa de Futebol?",
+    "opcoes": ["Azul", "Branco", "Vermelho (com verde)", "Amarelo"],
+    "resposta_correta": "Vermelho (com verde)"
+  },
+  {
+    "pergunta": "Quantos minutos dura o tempo regulamentar de um jogo de futebol (excluindo compensações)?",
+    "opcoes": ["45 minutos", "80 minutos", "90 minutos", "100 minutos"],
+    "resposta_correta": "90 minutos"
+  },
+  {
+    "pergunta": "Qual a cidade onde se disputaram os Jogos Olímpicos de Verão de 2024?",
+    "opcoes": ["Londres", "Paris", "Rio de Janeiro", "Tóquio"],
+    "resposta_correta": "Paris"
+  },
+  {
+    "pergunta": "De quantos em quantos anos se realizam os Jogos Olímpicos de Verão?",
+    "opcoes": ["2 anos", "4 anos", "5 anos", "6 anos"],
+    "resposta_correta": "4 anos"
+  },
+  {
+    "pergunta": "Qual o atleta português conhecido como o 'Pantera Negra'?",
+    "opcoes": ["Eusébio", "Cristiano Ronaldo", "Pauleta", "Nani"],
+    "resposta_correta": "Eusébio"
+  },
+  {
+    "pergunta": "Em que desporto se destacou o piloto português Miguel Oliveira?",
+    "opcoes": ["Fórmula 1", "Rali", "Motociclismo (MotoGP)", "Ciclismo"],
+    "resposta_correta": "Motociclismo (MotoGP)"
+  },
+  {
+    "pergunta": "Qual o nome da principal prova de ciclismo disputada em estrada em Portugal?",
+    "opcoes": ["Tour de França", "Vuelta a Espanha", "Volta a Portugal", "Giro d'Italia"],
+    "resposta_correta": "Volta a Portugal"
+  },
+  {
+    "pergunta": "Qual a camisola usada pelo líder da classificação geral na Volta a Portugal em Bicicleta?",
+    "opcoes": ["Camisola Vermelha", "Camisola Amarela", "Camisola Verde", "Camisola Branca"],
+    "resposta_correta": "Camisola Amarela"
+  },
+  {
+    "pergunta": "Quantos jogadores constituem uma equipa em campo num jogo de voleibol?",
+    "opcoes": ["5", "6", "7", "11"],
+    "resposta_correta": "6"
+  },
+  {
+    "pergunta": "Qual o desporto em que se utiliza uma raquete e um volante?",
+    "opcoes": ["Ténis", "Badminton", "Pingue-Pongue", "Squash"],
+    "resposta_correta": "Badminton"
+  },
+  {
+    "pergunta": "Qual o tenista espanhol conhecido como o 'Rei da Terra Batida'?",
+    "opcoes": ["Carlos Alcaraz", "Rafael Nadal", "Pablo Almagro", "Juan Carlos Ferrero"],
+    "resposta_correta": "Rafael Nadal"
+  },
+  {
+    "pergunta": "Qual o desporto praticado pelo português Neemias Queta na NBA?",
+    "opcoes": ["Futebol", "Basquetebol", "Rugby", "Voleibol"],
+    "resposta_correta": "Basquetebol"
+  },
+  {
+    "pergunta": "Quantos pontos vale um lançamento livre convertido no basquetebol?",
+    "opcoes": ["1 ponto", "2 pontos", "3 pontos", "5 pontos"],
+    "resposta_correta": "1 ponto"
+  },
+  {
+    "pergunta": "Qual a modalidade em que o português Pedro Pichardo conquistou o ouro olímpico em Tóquio?",
+    "opcoes": ["Salto Triplo", "Salto em Altura", "Lançamento do Peso", "Maratona"],
+    "resposta_correta": "Triplo salto"
+  },
+  {
+    "pergunta": "Qual o desporto em que o português Fernando Pimenta conquistou várias medalhas olímpicas e mundiais?",
+    "opcoes": ["Canoagem", "Natação", "Triatlo", "Ciclismo"],
+    "resposta_correta": "Canoagem"
+  },
+  {
+    "pergunta": "Qual o desporto praticado pela portuguesa Telma Monteiro?",
+    "opcoes": ["Ténis", "Judo", "Carate", "Taekwondo"],
+    "resposta_correta": "Judo"
+  },
+  {
+    "pergunta": "Em que modalidade se destacou a atleta portuguesa Rosa Mota?",
+    "opcoes": ["Salto em Altura", "Atletismo (Maratona)", "Natação", "Ciclismo"],
+    "resposta_correta": "Atletismo (Maratona)"
+  },
+  {
+    "pergunta": "Qual o nome do treinador de futebol português conhecido como 'The Special One'?",
+    "opcoes": ["José Mourinho", "Jorge Jesus", "Fernando Santos", "Sérgio Conceição"],
+    "resposta_correta": "José Mourinho"
+  },
+  {
+    "pergunta": "Em que país se realizou o Campeonato do Mundo de Futebol de 2022?",
+    "opcoes": ["Rússia", "Catar", "Brasil", "Alemanha"],
+    "resposta_correta": "Catar"
+  },
+  {
+    "pergunta": "Qual a seleção que venceu o Campeonato do Mundo de Futebol de 2022?",
+    "opcoes": ["França", "Argentina", "Brasil", "Croácia"],
+    "resposta_correta": "Argentina"
+  },
+  {
+    "pergunta": "Quantos sets são necessários vencer para ganhar um jogo feminino num torneio do Grand Slam de ténis?",
+    "opcoes": ["2 sets", "3 sets", "4 sets", "1 set"],
+    "resposta_correta": "2 sets"
+  },
+  {
+    "pergunta": "Qual o desporto em que os jogadores tentam colocar uma bola pequena em 18 buracos com o menor número de tacadas?",
+    "opcoes": ["Críquete", "Golfe", "Básquetebol", "Ténis"],
+    "resposta_correta": "Golfe"
+  },
+  {
+    "pergunta": "Qual a cor do cartão que expulsa um jogador de futebol de campo?",
+    "opcoes": ["Amarelo", "Azul", "Vermelho", "Verde"],
+    "resposta_correta": "Cartão vermelho"
+  },
+  {
+    "pergunta": "Quantos anéis estão representados na bandeira dos Jogos Olímpicos?",
+    "opcoes": ["4", "5", "6", "7"],
+    "resposta_correta": "5"
+  },
+  {
+    "pergunta": "Qual o nome da prova de resistência automóvel que se realiza anualmente durante 24 horas em França?",
+    "opcoes": ["Le Mans", "Fórmula 1", "Rali de Dakar", "Monaco"],
+    "resposta_correta": "24 Horas de Le Mans"
+  },
+  {
+    "pergunta": "Em que desporto se destacou o piloto brasileiro Ayrton Senna?",
+    "opcoes": ["Rali", "Fórmula 1", "Motociclismo", "Karting"],
+    "resposta_correta": "Fórmula 1"
+  },
+  {
+    "pergunta": "Qual a modalidade praticada por Ricardinho, considerado várias vezes o melhor jogador do mundo?",
+    "opcoes": ["Futebol", "Futsal", "Hóquei em Patins", "Basquetebol"],
+    "resposta_correta": "Futsal"
+  },
+  {
+    "pergunta": "Quantos jogadores de cada equipa estão em campo num jogo oficial de futsal?",
+    "opcoes": ["4", "5", "6", "7"],
+    "resposta_correta": "5"
+  },
+    {
+    "pergunta": "Em que desporto se utilizam os termos 'strike' e 'spare'?",
+    "opcoes": ["Bowling", "Boliche", "Dardo", "Bilhar"],
+    "resposta_correta": "Bowling"
+  },
+  {
+    "pergunta": "Em que modalidade se disputam provas de estilo livre, bruços, costas e mariposa?",
+    "opcoes": ["Natação", "Triatlo", "Polo Aquático", "Surf"],
+    "resposta_correta": "Natação"
+  },
+  {
+    "pergunta": "Qual a distância oficial de uma maratona em quilómetros (valor aproximado)?",
+    "opcoes": ["42,195 km", "40,000 km", "45,000 km", "38,500 km"],
+    "resposta_correta": "42,195 km"
+  },
+  {
+    "pergunta": "Qual o desporto em que Portugal conquistou vários títulos mundiais e europeus sobre patins e com um stick?",
+    "opcoes": ["Hóquei em patins", "Futebol", "Basquetebol", "Caratê"],
+    "resposta_correta": "Hóquei em patins"
+  },
+  {
+    "pergunta": "Qual o clube português que tem um leão no seu emblema?",
+    "opcoes": ["Sporting Clube de Portugal", "SL Benfica", "FC Porto", "Vitória de Guimarães"],
+    "resposta_correta": "Sporting Clube de Portugal"
+  },
+  {
+    "pergunta": "Qual o clube português que tem uma águia como símbolo?",
+    "opcoes": ["SL Benfica", "Sporting Clube de Portugal", "FC Porto", "Vitória de Guimarães"],
+    "resposta_correta": "SL Benfica"
+  },
+  {
+    "pergunta": "Qual o clube português que tem um dragão no seu emblema?",
+    "opcoes": ["FC Porto", "SL Benfica", "Sporting Clube de Portugal", "Vitória de Guimarães"],
+    "resposta_correta": "FC Porto"
+  },
+  {
+    "pergunta": "Em que cidade portuguesa fica sediado o Vitória Sport Clube?",
+    "opcoes": ["Guimarães", "Braga", "Porto", "Lisboa"],
+    "resposta_correta": "Guimarães"
+  },
+  {
+    "pergunta": "Em que cidade portuguesa fica sediado o Sporting Clube de Braga?",
+    "opcoes": ["Braga", "Guimarães", "Porto", "Lisboa"],
+    "resposta_correta": "Braga"
+  },
+  {
+    "pergunta": "Qual o desporto em que se usa uma prancha para deslizar nas ondas, muito praticado na Nazaré e em Peniche?",
+    "opcoes": ["Surf", "Motonáutica", "Vela", "Bodyboard"],
+    "resposta_correta": "Surf"
+  },
+  {
+    "pergunta": "Qual o nome da praia portuguesa mundialmente famosa pelas suas ondas gigantes?",
+    "opcoes": ["Praia do Norte (Nazaré)", "Praia de Nazaré", "Praia de Peniche", "Praia da Nazaré"],
+    "resposta_correta": "Praia do Norte (Nazaré)"
+  },
+  {
+    "pergunta": "Quantos minutos dura cada parte de um jogo oficial de andebol?",
+    "opcoes": ["30 minutos", "45 minutos", "20 minutos", "15 minutos"],
+    "resposta_correta": "30 minutos"
+  },
+  {
+    "pergunta": "Qual o desporto em que os pugilistas combatem num ringue usando luvas almofadadas?",
+    "opcoes": ["Boxe", "Luta Livre", "Judô", "Karate"],
+    "resposta_correta": "Boxe"
+  },
+  {
+    "pergunta": "Qual o nome do torneio de ténis mais antigo do mundo, disputado em relva em Londres?",
+    "opcoes": ["Wimbledon", "Roland Garros", "US Open", "Australian Open"],
+    "resposta_correta": "Wimbledon"
+  },
+  {
+    "pergunta": "Qual o desporto em que se utiliza o termo 'xeque-mate'?",
+    "opcoes": ["Xadrez", "Damas", "Trunfo", "Póker"],
+    "resposta_correta": "Xadrez"
+  },
+  {
+    "pergunta": "Qual a seleção de futebol que venceu mais Campeonatos do Mundo até hoje?",
+    "opcoes": ["Brasil (5 títulos)", "Alemanha", "Itália", "Argentina"],
+    "resposta_correta": "Brasil (5 títulos)"
+  },
+  {
+    "pergunta": "Em que desporto se destacou o velocista jamaicano Usain Bolt?",
+    "opcoes": ["Atletismo", "Natação", "Ciclismo", "Futebol"],
+    "resposta_correta": "Atletismo"
+  },
+  {
+    "pergunta": "Qual o nome da competição europeia de clubes mais importante no futebol?",
+    "opcoes": ["Liga dos Campeões (UEFA Champions League)", "Europa League", "Conference League", "Taça de Portugal"],
+    "resposta_correta": "Liga dos Campeões (UEFA Champions League)"
+  },
+  {
+    "pergunta": "Em que ano Portugal organizou o Campeonato Europeu de Futebol (Euro 2004)?",
+    "opcoes": ["2004", "2000", "2008", "2012"],
+    "resposta_correta": "2004"
+  },
+  {
+    "pergunta": "Qual a seleção que derrotou Portugal na final do Euro 2004 em Lisboa?",
+    "opcoes": ["Grécia", "França", "Alemanha", "Espanha"],
+    "resposta_correta": "Grécia"
+  },
+  {
+    "pergunta": "Qual o jogador português que marcou o golo da vitória na final do Euro 2016 frente à França?",
+    "opcoes": ["Éder", "Cristiano Ronaldo", "Ricardo Quaresma", "Nani"],
+    "resposta_correta": "Éder"
+  },
+  {
+    "pergunta": "Quantos jogadores de cada equipa estão em campo num jogo de râguebi de XV?",
+    "opcoes": ["15", "11", "13", "7"],
+    "resposta_correta": "15"
+  },
+  {
+    "pergunta": "Em que desporto a equipa portuguesa 'Os Lobos' participa nos Mundiais?",
+    "opcoes": ["Râguebi", "Futebol", "Hóquei", "Basquetebol"],
+    "resposta_correta": "Râguebi"
+  },
+  {
+    "pergunta": "Qual a cor da camisola do guarda-redes numa equipa de futebol em relação aos colegas de campo?",
+    "opcoes": ["Diferente dos restantes jogadores de campo", "Igual aos restantes", "Preta", "Branca"],
+    "resposta_correta": "Diferente dos restantes jogadores de campo"
+  },
+  {
+    "pergunta": "Qual o desporto em que os atletas saltam sobre uma fasquia com o auxílio de uma vara flexível?",
+    "opcoes": ["Salto com vara", "Salto em altura", "Salto triplo", "Pentatlo"],
+    "resposta_correta": "Salto com vara"
+  },
+  {
+    "pergunta": "Qual o nome da competição nacional de futebol onde participam clubes de todos os escalões em eliminatórias em Portugal?",
+    "opcoes": ["Taça de Portugal", "Liga Portuguesa", "Supercupa", "Taça da Liga"],
+    "resposta_correta": "Taça de Portugal"
+  },
+  {
+    "pergunta": "Em que estádio português se disputa tradicionalmente a final da Taça de Portugal de futebol?",
+    "opcoes": ["Estádio Nacional (Jamor)", "Estádio da Luz", "Estádio do Dragão", "Estádio José Alvalade"],
+    "resposta_correta": "Estádio Nacional (Jamor)"
+  },
+  {
+    "pergunta": "Qual o desporto em que se utiliza um florete, uma espada ou um sabre?",
+    "opcoes": ["Esgrima", "Fencing", "Esgrima de Sabre", "Esgrima de Florete"],
+    "resposta_correta": "Esgrima"
+  },
+  {
+    "pergunta": "Qual o desporto praticado pelo português João Almeida?",
+    "opcoes": ["Ciclismo", "Atletismo", "Natação", "Ténis"],
+    "resposta_correta": "Ciclismo"
+  },
+  {
+    "pergunta": "Qual a marca italiana de carros de Fórmula 1 conhecida pela cor vermelha e pelo símbolo do cavalo empinado?",
+    "opcoes": ["Ferrari", "Lamborghini", "Maserati", "Alfa Romeo"],
+    "resposta_correta": "Ferrari"
+  },
+  {
+    "pergunta": "Quantos pontos vale um ensaio no râguebi?",
+    "opcoes": ["5 pontos", "7 pontos", "3 pontos", "2 pontos"],
+    "resposta_correta": "5 pontos"
+  },
+  {
+    "pergunta": "Qual o desporto em que se utiliza o termo 'ippon' para atribuir a pontuação máxima?",
+    "opcoes": ["Judo", "Carate", "Taekwondo", "Judô"],
+    "resposta_correta": "Judo"
+  },
+  {
+    "pergunta": "Em que país nasceu o futebol moderno?",
+    "opcoes": ["Inglaterra", "Brasil", "França", "Alemanha"],
+    "resposta_correta": "Inglaterra"
+  }
+]
+
+

@@ -1,0 +1,341 @@
+[
+  {
+    "pergunta": "Em que ano o FC Porto venceu pela primeira vez a Taça dos Clubes Campeões Europeus, em Viena?",
+    "opcoes": ["1987", "1960", "1982", "1996"],
+    "resposta_correta": "1987"
+  },
+  {
+    "pergunta": "Qual o jogador português que marcou o golo de calcanhar na final da Taça dos Campeões Europeus de 1987 pelo FC Porto?",
+    "opcoes": ["Rabah Madjer", "Fernando Gomes", "Paulo Futre", "António Oliveira"],
+    "resposta_correta": "Rabah Madjer"
+  },
+  {
+    "pergunta": "Em que anos consecutivos o SL Benfica venceu a Taça dos Clubes Campeões Europeus na década de 1960?",
+    "opcoes": ["1961 e 1962", "1960 e 1961", "1962 e 1963", "1964 e 1965"],
+    "resposta_correta": "1961 e 1962"
+  },
+  {
+    "pergunta": "Quem foi o treinador do SL Benfica nas duas conquistas da Taça dos Clubes Campeões Europeus (1961 e 1962)?",
+    "opcoes": ["Béla Guttmann", "Evaristo de Macedo", "Otto Glanzer", "Hélio de Cosson"],
+    "resposta_correta": "Béla Guttmann"
+  },
+  {
+    "pergunta": "Em que ano o Sporting CP conquistou a Taça das Taças frente ao MTK Budapeste?",
+    "opcoes": ["1964", "1962", "1966", "1968"],
+    "resposta_correta": "1964"
+  },
+  {
+    "pergunta": "Quem foi o primeiro jogador português a vencer a Bola de Ouro da revista France Football, em 1965?",
+    "opcoes": ["Eusébio", "Luís Figo", "Pauleta", "Cristiano Ronaldo"],
+    "resposta_correta": "Eusébio"
+  },
+  {
+    "pergunta": "Qual o jogador português que venceu a Bola de Ouro no ano 2000?",
+    "opcoes": ["Luís Figo", "Cristiano Ronaldo", "Rui Costa", "Deco"],
+    "resposta_correta": "Luís Figo"
+  },
+  {
+    "pergunta": "Em que ano o atleta português Carlos Lopes conquistou a medalha de ouro na maratona dos Jogos Olímpicos?",
+    "opcoes": ["1984 (Los Angeles)", "1988 (Seul)", "1980 (Moscou)", "1992 (Barcelona)"],
+    "resposta_correta": "1984 (Los Angeles)"
+  },
+  {
+    "pergunta": "Em que Jogos Olímpicos a atleta portuguesa Rosa Mota conquistou a medalha de ouro na maratona?",
+    "opcoes": ["Jogos Olímpicos de Seul 1988", "Jogos Olímpicos de Barcelona 1992", "Jogos Olímpicos de Atlanta 1996", "Jogos Olímpicos de Seul 1988"],
+    "resposta_correta": "Jogos Olímpicos de Seul 1988"
+  },
+  {
+    "pergunta": "Qual a atleta portuguesa que venceu os 10 000 metros nos Jogos Olímpicos de Atlanta em 1996?",
+    "opcoes": ["Fernanda Ribeiro", "Rosa Mota", "Manuela Machado", "Maria de Fátima"],
+    "resposta_correta": "Fernanda Ribeiro"
+  },
+  {
+    "pergunta": "Qual o atleta português que conquistou o ouro no triplo salto nos Jogos Olímpicos de Pequim em 2008?",
+    "opcoes": ["Nelson Évora", "Pedro Taques", "João Pereira", "Armando Teixeira"],
+    "resposta_correta": "Nelson Évora"
+  },
+  {
+    "pergunta": "Em que ano o ciclista português Rui Costa se sagrou Campeão do Mundo de Estrada em Florença?",
+    "opcoes": ["2013", "2011", "2015", "2012"],
+    "resposta_correta": "2013"
+  },
+  {
+    "pergunta": "Qual o ciclista português que subiu duas vezes ao pódio da Volta a França, em 1978 e 1979?",
+    "opcoes": ["Joaquim Agostinho", "Pedro Delgado", "Joaquim Silva", "Rui Costa"],
+    "resposta_correta": "Joaquim Agostinho"
+  },
+  {
+    "pergunta": "Qual o piloto português que se sagrou campeão mundial de Ralis (PWRC) em 2009 e 2010?",
+    "opcoes": ["Armindo Araújo", "Miguel Campos", "Bruno de Souza", "Sérgio Mendes"],
+    "resposta_correta": "Armindo Araújo"
+  },
+  {
+    "pergunta": "Em que ano a seleção portuguesa de futebol de sub-20 venceu o Campeonato do Mundo em Lisboa?",
+    "opcoes": ["1991", "1989", "1993", "1995"],
+    "resposta_correta": "1991"
+  },
+  {
+    "pergunta": "Quem era o selecionador nacional de Portugal na conquista do Euro 2016 e da Liga das Nações 2019?",
+    "opcoes": ["Fernando Santos", "Carlos Queiroz", "Rui Costa", "Jorge Jesus"],
+    "resposta_correta": "Fernando Santos"
+  },
+  {
+    "pergunta": "Contra que seleção Portugal venceu a final da primeira edição da Liga das Nações da UEFA, em 2019?",
+    "opcoes": ["Países Baixos (Holanda)", "França", "Alemanha", "Espanha"],
+    "resposta_correta": "Países Baixos (Holanda)"
+  },
+  {
+    "pergunta": "Qual o jogador que marcou o golo da vitória de Portugal na final da Liga das Nações de 2019?",
+    "opcoes": ["Gonçalo Guedes", "Cristiano Ronaldo", "Bernardo Silva", "João Cancelo"],
+    "resposta_correta": "Gonçalo Guedes"
+  },
+  {
+    "pergunta": "Em que cidade portuguesa se realizou a final da Liga dos Campeões de 2014?",
+    "opcoes": ["Lisboa (Estádio da Luz)", "Porto", "Braga", "Setúbal"],
+    "resposta_correta": "Lisboa (Estádio da Luz)"
+  },
+  {
+    "pergunta": "Qual o clube português que venceu a Taça UEFA em 2003 e a Liga dos Campeões em 2004?",
+    "opcoes": ["Futebol Clube do Porto", "SL Benfica", "Sporting CP", "Vitória SC"],
+    "resposta_correta": "Futebol Clube do Porto"
+  },
+  {
+    "pergunta": "Em que estádio alemão o FC Porto venceu a final da Liga dos Campeões de 2004 frente ao Mónaco?",
+    "opcoes": ["Arena AufSchalke (Gelsenkirchen)", "Allianz Arena", "Signal Iduna Park", "Olympiastadion"],
+    "resposta_correta": "Arena AufSchalke (Gelsenkirchen)"
+  },
+  {
+    "pergunta": "Qual o clube português que chegou à final da Liga Europa em 2011, perdida frente ao FC Porto?",
+    "opcoes": ["Sporting Clube de Braga", "SL Benfica", "Vitória SC", "Boavista"],
+    "resposta_correta": "Sporting Clube de Braga"
+  },
+  {
+    "pergunta": "Qual o nome do troféu entregue ao vencedor do torneio de ténis de Roland Garros em singulares masculinos?",
+    "opcoes": ["Taça dos Mosqueteiros", "Troféu Wimbledon", "Taça Davis", "US Open Trophy"],
+    "resposta_correta": "Taça dos Mosqueteiros"
+  },
+  {
+    "pergunta": "Qual o único tenista português da história a vencer um torneio do circuito ATP em singulares?",
+    "opcoes": ["João Sousa", "Nuno Borges", "Frederico Gil", "Salvador Ferrer"],
+    "resposta_correta": "João Sousa"
+  },
+  {
+    "pergunta": "Em que ano Portugal venceu pela primeira vez o Campeonato do Mundo de Futsal da FIFA?",
+    "opcoes": ["2021 (na Lituânia)", "2015", "2019", "2023"],
+    "resposta_correta": "2021 (na Lituânia)"
+  },
+    {
+    "pergunta": "Quem era o selecionador nacional de Portugal na conquista do Euro 2016 e da Liga das Nações 2019?",
+    "opcoes": ["Fernando Santos", "Carlos Queiroz", "Rui Costa", "Jorge Jesus"],
+    "resposta_correta": "Fernando Santos"
+  },
+  {
+    "pergunta": "Contra que seleção Portugal venceu a final da primeira edição da Liga das Nações da UEFA, em 2019, no Estádio do Dragão?",
+    "opcoes": ["Países Baixos (Holanda)", "França", "Alemanha", "Espanha"],
+    "resposta_correta": "Países Baixos (Holanda)"
+  },
+  {
+    "pergunta": "Qual o jogador que marcou o golo da vitória de Portugal na final da Liga das Nações de 2019?",
+    "opcoes": ["Gonçalo Guedes", "Cristiano Ronaldo", "Bernardo Silva", "João Cancelo"],
+    "resposta_correta": "Gonçalo Guedes"
+  },
+  {
+    "pergunta": "Em que cidade portuguesa se realizou a final da Liga dos Campeões de 2014 entre Real Madrid e Atlético de Madrid?",
+    "opcoes": ["Lisboa (Estádio da Luz)", "Porto", "Braga", "Setúbal"],
+    "resposta_correta": "Lisboa (Estádio da Luz)"
+  },
+  {
+    "pergunta": "Qual o clube português que venceu a Taça UEFA em 2003 e a Liga dos Campeões em 2004?",
+    "opcoes": ["Futebol Clube do Porto", "SL Benfica", "Sporting CP", "Vitória SC"],
+    "resposta_correta": "Futebol Clube do Porto"
+  },
+  {
+    "pergunta": "Em que estádio alemão o FC Porto venceu a final da Liga dos Campeões de 2004 frente ao Mónaco?",
+    "opcoes": ["Arena AufSchalke (Gelsenkirchen)", "Allianz Arena", "Signal Iduna Park", "Olympiastadion"],
+    "resposta_correta": "Arena AufSchalke (Gelsenkirchen)"
+  },
+  {
+    "pergunta": "Qual o clube português que chegou à final da Liga Europa em 2011, perdida frente ao FC Porto em Dublin?",
+    "opcoes": ["Sporting Clube de Braga", "SL Benfica", "Vitória SC", "Boavista"],
+    "resposta_correta": "Sporting Clube de Braga"
+  },
+  {
+    "pergunta": "Qual o nome do troféu entregue ao vencedor do torneio de ténis de Roland Garros em singulares masculinos?",
+    "opcoes": ["Taça dos Mosqueteiros", "Troféu Wimbledon", "Taça Davis", "US Open Trophy"],
+    "resposta_correta": "Taça dos Mosqueteiros"
+  },
+  {
+    "pergunta": "Qual o único tenista português da história a vencer um torneio do circuito ATP em singulares?",
+    "opcoes": ["João Sousa", "Nuno Borges", "Frederico Gil", "Salvador Ferrer"],
+    "resposta_correta": "João Sousa"
+  },
+  {
+    "pergunta": "Em que ano Portugal venceu pela primeira vez o Campeonato do Mundo de Futsal da FIFA?",
+    "opcoes": ["2021 (na Lituânia)", "2015", "2019", "2023"],
+    "resposta_correta": "2021 (na Lituânia)"
+  },
+  {
+    "pergunta": "Qual o nome do selecionador que levou Portugal aos títulos mundial e europeu de futsal?",
+    "opcoes": ["Jorge Braz", "Carlos Queiroz", "Rui Costa", "Fernando Santos"],
+    "resposta_correta": "Jorge Braz"
+  },
+  {
+    "pergunta": "Quantos sets são necessários vencer para ganhar um encontro masculino num torneio do Grand Slam de ténis?",
+    "opcoes": ["3 sets", "2 sets", "5 sets", "1 set"],
+    "resposta_correta": "3 sets"
+  },
+  {
+    "pergunta": "Em que país se disputou o Campeonato do Mundo de Futebol de 1966, onde Portugal alcançou o 3.º lugar?",
+    "opcoes": ["Inglaterra", "Brasil", "Alemanha", "França"],
+    "resposta_correta": "Inglaterra"
+  },
+  {
+    "pergunta": "Quantos golos marcou Eusébio no Campeonato do Mundo de Futebol de 1966, sagrando-se o melhor marcador da prova?",
+    "opcoes": ["9 golos", "5 golos", "11 golos", "7 golos"],
+    "resposta_correta": "9 golos"
+  },
+  {
+    "pergunta": "Qual o nome do autódromo português localizado no Algarve que recebeu corridas de Fórmula 1 em 2020 e 2021?",
+    "opcoes": ["Autódromo Internacional do Algarve (Portimão)", "Autódromo do Estoril", "Circuito do Algarve", "Autódromo de Faro"],
+    "resposta_correta": "Autódromo Internacional do Algarve (Portimão)"
+  },
+  {
+    "pergunta": "Qual o antigo circuito português onde Ayrton Senna conquistou a sua primeira vitória na Fórmula 1, em 1985?",
+    "opcoes": ["Autódromo do Estoril", "Circuito de Lisboa", "Autódromo de Algarve", "Circuito de Espinho"],
+    "resposta_correta": "Autódromo do Estoril"
+  },
+  {
+    "pergunta": "Quantos pontos vale um lançamento convertido atrás da linha de 6,75 metros no basquetebol FIBA?",
+    "opcoes": ["3 pontos", "2 pontos", "1 ponto", "4 pontos"],
+    "resposta_correta": "3 pontos"
+  },
+  {
+    "pergunta": "Qual o clube português com mais títulos conquistados na Primeira Liga de Futebol?",
+    "opcoes": ["Sport Lisboa e Benfica", "FC Porto", "Sporting CP", "SC Braga"],
+    "resposta_correta": "Sport Lisboa e Benfica"
+  },
+  {
+    "pergunta": "Qual o nome da prova que opõe anualmente o campeão nacional e o vencedor da Taça de Portugal de futebol?",
+    "opcoes": ["Supertaça Cândido de Oliveira", "Taça da Liga", "Supertaça de Portugal", "Taça de Portugal"],
+    "resposta_correta": "Supertaça Cândido de Oliveira"
+  },
+  {
+    "pergunta": "Em que cidade se disputou o Campeonato do Mundo de Futebol de 2014, onde Portugal participou?",
+    "opcoes": ["Brasil (país anfitrião)", "Alemanha", "Rússia", "África do Sul"],
+    "resposta_correta": "Brasil (país anfitrião)"
+  },
+  {
+    "pergunta": "Qual o nadador português que conquistou o ouro nos 50 metros mariposa nos Mundiais de Natação de Doha em 2024?",
+    "opcoes": ["Diogo Ribeiro", "João Pereirra", "Teofilo Nunes", "Hugo Filipe"],
+    "resposta_correta": "Diogo Ribeiro"
+  },
+    {
+    "pergunta": "Qual o nome do troféu atribuído ao campeão da liga norte-americana de hóquei no gelo (NHL)?",
+    "opcoes": ["Stanley Cup", "Lombardi Trophy", "Calder Trophy", "Vezina Trophy"],
+    "resposta_correta": "Stanley Cup"
+  },
+  {
+    "pergunta": "Qual o desporto em que se utiliza o termo 'birdie' quando um jogador completa um buraco uma tacada abaixo do par?",
+    "opcoes": ["Golfe", "Ténis", "Badminton", "Futebol"],
+    "resposta_correta": "Golfe"
+  },
+  {
+    "pergunta": "Em que modalidade olímpica se destacou o português Gustavo Ribeiro?",
+    "opcoes": ["Skate (Street)", "Surf", "Skateboarding Park", "Patinagem"],
+    "resposta_correta": "Skate (Street)"
+  },
+  {
+    "pergunta": "Qual o nome da surfista portuguesa que se sagrou campeã europeia e competiu nos Jogos Olímpicos de Tóquio e Paris?",
+    "opcoes": ["Teresa Bonvalot", "Marina de Sá", "Vitorória de Castro", "Alice de Almeida"],
+    "resposta_correta": "Teresa Bonvalot"
+  },
+  {
+    "pergunta": "Qual o jogador português que detém o recorde de mais internacionalizações pela Seleção A de futebol?",
+    "opcoes": ["Cristiano Ronaldo", "Rui Costa", "Eusébio", "Luis Figo"],
+    "resposta_correta": "Cristiano Ronaldo"
+  },
+  {
+    "pergunta": "Quem foi o treinador português que conquistou a Taça Libertadores da América pelo Flamengo em 2019 e pelo Palmeiras em 2020 e 2021?",
+    "opcoes": ["Jorge Jesus (2019) e Abel Ferreira (2020 e 2021)", "Jorge Jesus", "Abel Ferreira", "Fernando Santos"],
+    "resposta_correta": "Jorge Jesus (2019) e Abel Ferreira (2020 e 2021)"
+  },
+  {
+    "pergunta": "Qual o treinador português que venceu a Taça Libertadores da América por duas vezes consecutivas com o Palmeiras?",
+    "opcoes": ["Abel Ferreira", "Jorge Jesus", "Fernando Santos", "Jorge Jesus (2019)"],
+    "resposta_correta": "Abel Ferreira"
+  },
+  {
+    "pergunta": "Em que ano se realizou a primeira edição da Primeira Liga (então Campeonato da Liga Experimental) em Portugal?",
+    "opcoes": ["1934–1935", "1930–1931", "1938–1939", "1940–1941"],
+    "resposta_correta": "1934–1935"
+  },
+  {
+    "pergunta": "Qual o clube que venceu a primeira edição do Campeonato da Liga em Portugal na época 1934–1935?",
+    "opcoes": ["Futebol Clube do Porto", "SL Benfica", "Sporting CP", "Vitória de Setúbal"],
+    "resposta_correta": "Futebol Clube do Porto"
+  },
+  {
+    "pergunta": "Em que ano Portugal se sagrou Campeão do Mundo de Râguebi de Sevens?",
+    "opcoes": ["Nunca foi campeão mundial (participou pela primeira vez em 2007)", "2007", "2010", "2015"],
+    "resposta_correta": "Nunca foi campeão mundial (participou pela primeira vez em 2007)"
+  },
+  {
+    "pergunta": "Qual o nome do guardião português que defendeu três penáltis seguidos no desempate frente à Eslovénia no Euro 2024?",
+    "opcoes": ["Diogo Costa", "Rui Patrício", "Ederson", "João Cancelo"],
+    "resposta_correta": "Diogo Costa"
+  },
+  {
+    "pergunta": "Em que país se disputou o Campeonato Europeu de Futebol de 2024?",
+    "opcoes": ["Alemanha", "França", "Itália", "Inglaterra"],
+    "resposta_correta": "Alemanha"
+  },
+  {
+    "pergunta": "Qual o atleta paralímpico português que venceu o ouro no lançamento do peso F20 em Paris 2024?",
+    "opcoes": ["Miguel Monteiro", "Sandro Baessa", "Rui Silva", "João Pereira"],
+    "resposta_correta": "Miguel Monteiro"
+  },
+  {
+    "pergunta": "Qual o nome da prova de ciclismo de três semanas disputada em Espanha?",
+    "opcoes": ["Vuelta a España (Volta a Espanha)", "Tour de França", "Giro d'Italia", "Vuelta a Portugal"],
+    "resposta_correta": "Vuelta a España (Volta a Espanha)"
+  },
+  {
+    "pergunta": "Qual a cor da camisola que distingue o líder da classificação da montanha na Volta a França?",
+    "opcoes": ["Branca às bolinhas vermelhas", "Amarela", "Verde", "Vermelha"],
+    "resposta_correta": "Branca às bolinhas vermelhas"
+  },
+  {
+    "pergunta": "Qual o tenista suíço que conquistou 20 títulos do Grand Slam, incluindo 8 títulos em Wimbledon?",
+    "opcoes": ["Roger Federer", "Rafael Nadal", "Novak Djokovic", "Andy Murray"],
+    "resposta_correta": "Roger Federer"
+  },
+  {
+    "pergunta": "Qual o piloto britânico que igualou o recorde de sete títulos mundiais de Fórmula 1 de Michael Schumacher?",
+    "opcoes": ["Lewis Hamilton", "David Coulthard", "Jenson Button", "Lando Norris"],
+    "resposta_correta": "Lewis Hamilton"
+  },
+  {
+    "pergunta": "Em que cidade norte-americana fica sediada a equipa dos Boston Celtics, onde joga o português Neemias Queta?",
+    "opcoes": ["Boston", "Nova Iorque", "Los Angeles", "Chicago"],
+    "resposta_correta": "Boston"
+  },
+  {
+    "pergunta": "Qual o nome do antigo estádio do SL Benfica demolido em 2003 para dar lugar ao atual Estádio da Luz?",
+    "opcoes": ["Estádio da Luz (inaugurado em 1954)", "Estádio de Benfica", "Estádio de Lisboa", "Estádio do Dragão"],
+    "resposta_correta": "Estádio da Luz (inaugurado em 1954)"
+  },
+  {
+    "pergunta": "Qual o nome do antigo estádio do FC Porto utilizado antes da inauguração do Estádio do Dragão em 2003?",
+    "opcoes": ["Estádio das Antas", "Estádio do Porto", "Estádio do Dragão Antigo", "Estádio de Aliados"],
+    "resposta_correta": "Estádio das Antas"
+  },
+  {
+    "pergunta": "Qual o jogador português que foi eleito o Melhor Jogador do Mundo de Futsal pela FIFA por seis vezes?",
+    "opcoes": ["Ricardinho", "João Afonso", "Pito", "Aruman"],
+    "resposta_correta": "Ricardinho"
+  }
+]
+
+
+
+
